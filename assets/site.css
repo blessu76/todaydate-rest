@@ -105,7 +105,7 @@ summary { cursor: pointer; font-weight: 700; }
 details p { margin-block-start: var(--space-2); }
 footer .wrap { display: grid; gap: var(--space-3); padding-block: var(--space-4); }
 .lang-list { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); list-style: none; margin: 0; padding: 0; font-size: var(--text-small); }
-.lang-list a { display: inline-block; padding-block: .6rem; }
+footer .lang-list a { display: inline-flex; align-items: center; min-height: 44px; padding-block: .6rem; }
 .lang-list [aria-current="page"] { font-weight: 800; }
 .legal { display: grid; gap: var(--space-5); max-width: 46rem; padding-block: clamp(2rem, 6vw, 4rem); }
 .legal h1 { font-size: var(--text-title); }
