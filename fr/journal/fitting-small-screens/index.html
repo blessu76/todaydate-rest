@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faire de la place sur un petit écran · 오늘 어때</title>
+<meta name="description" content="오늘 어때 tourne en 12 langues sur des téléphones de 320 points de large, et aussi avec du texte agrandi. Voici comment nous vérifions les écrans et ce que fait le texte quand la place manque.">
+<meta name="theme-color" content="#f7f5ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131e19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Faire de la place sur un petit écran · 오늘 어때">
+<meta property="og:description" content="오늘 어때 tourne en 12 langues sur des téléphones de 320 points de large, et aussi avec du texte agrandi. Voici comment nous vérifions les écrans et ce que fait le texte quand la place manque.">
+<meta property="og:url" content="https://todaydate.ipe.rest/fr/journal/fitting-small-screens/">
+<link rel="canonical" href="https://todaydate.ipe.rest/fr/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="en" href="https://todaydate.ipe.rest/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="ko" href="https://todaydate.ipe.rest/ko/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="ja" href="https://todaydate.ipe.rest/ja/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="zh-Hant" href="https://todaydate.ipe.rest/zh-hant/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="es" href="https://todaydate.ipe.rest/es/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="pt-BR" href="https://todaydate.ipe.rest/pt-br/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="fr" href="https://todaydate.ipe.rest/fr/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="de" href="https://todaydate.ipe.rest/de/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="id" href="https://todaydate.ipe.rest/id/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="th" href="https://todaydate.ipe.rest/th/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="vi" href="https://todaydate.ipe.rest/vi/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="tr" href="https://todaydate.ipe.rest/tr/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="x-default" href="https://todaydate.ipe.rest/journal/fitting-small-screens/">
+<link rel="icon" href="/assets/icon.svg?v=20261119" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261124">
+<link rel="stylesheet" href="/assets/journal.css?v=20261126">
+<script>
+try { var s = localStorage.getItem('todaydate-theme'); if (s === 'light' || s === 'dark') document.documentElement.dataset.theme = s; } catch (e) {}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="/fr/">오늘 어때</a>
+    <div class="bar-end">
+      <a class="button secondary" href="/fr/journal/">Journal</a>
+      <button type="button" class="button secondary theme-toggle" data-theme-toggle>Thème</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap journal-post">
+  <p class="eyebrow"><a href="/fr/journal/">Journal</a> · <time datetime="2026-12-11">2026-12-11</time></p>
+  <h1>Faire de la place sur un petit écran</h1>
+  <p class="muted lead">오늘 어때 tourne en 12 langues sur des téléphones de 320 points de large, et aussi avec du texte agrandi. Voici comment nous vérifions les écrans et ce que fait le texte quand la place manque.</p>
+  <div class="prose">
+<p>Une ligne qui tient tout juste en coréen peut s’allonger d’un tiers en allemand ou en français, et un téléphone réglé avec un texte plus grand laisse moins de place, quelle que soit la langue. 오늘 어때 est disponible en 12 langues : chaque écran doit donc tenir sur les plus petits téléphones et avec un texte agrandi, pas seulement sur l’appareil pour lequel il a été dessiné.</p>
+<h2>Une grille d’écrans à vérifier</h2>
+<p>Avant chaque version, les écrans principaux sont testés automatiquement selon une grille : les 12 langues, deux largeurs, 320 points (la largeur de téléphone la plus étroite) et 375 points, et deux tailles de texte, la taille par défaut et une taille 1,3 fois plus grande. Le test échoue si un texte est coupé ou dépasse le nombre de lignes autorisé.</p>
+<p>Cette grille a repéré de vrais problèmes. Sur les petits téléphones, les cartes de l’écran d’accueil chevauchaient le bouton de mode. Le titre <strong>100 jours</strong> de la collection passait sur deux lignes. Les bandeaux de chapitre arrivaient trop près du visage du personnage. Tout cela a été corrigé, et les tests veillent désormais à ce que ça ne revienne pas.</p>
+<h2>Quand une ligne est trop longue</h2>
+<p>Les dialogues partent de leur taille normale et ne peuvent que rapetisser, jamais grandir. Si une réplique ne tient pas dans la bulle, le texte diminue d’un cran à la fois, jusqu’à 12 points. La taille est mesurée sur la réplique complète, si bien qu’elle ne change pas pendant que le texte s’affiche, et si le texte en gras est activé, la mesure se fait en gras. Si la réplique ne tient toujours pas à 12 points, comme cela peut arriver avec les plus grandes tailles d’accessibilité, la bulle défile au lieu de couper le texte.</p>
+<p>Les titres de fin font l’objet du même soin. Un titre commence en grand et peut rapetisser pour tenir sur deux lignes. Nous vérifions aussi que la seconde ligne ne garde jamais un ou deux caractères isolés, et en coréen, les mots ne sont jamais coupés au milieu. Ces règles sont testées avec tous les titres de fin, dans les 12 langues, à plusieurs largeurs et avec la vraie police.</p>
+<h2>Laisser le texte passer à la ligne</h2>
+<p>Parfois, mieux vaut passer à la ligne que rapetisser. Avec un texte agrandi, les titres des notes de version et les boutons de l’écran de fin s’étendent désormais sur plusieurs lignes au lieu d’être coupés. Sur l’écran d’accueil, si la hauteur manque pour les cartes, toute la page défile afin que le bouton pour commencer et les Réglages restent à portée de doigt.</p>
+<p>Rien de tout cela ne se voit quand tout fonctionne. C’est bien l’idée : l’écran doit simplement tenir, quels que soient le téléphone et la langue.</p>
+  </div>
+  <ul class="lang-list journal-languages"><li><a href="/journal/fitting-small-screens/" hreflang="en" lang="en">English</a></li><li><a href="/ko/journal/fitting-small-screens/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/ja/journal/fitting-small-screens/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-hant/journal/fitting-small-screens/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/journal/fitting-small-screens/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/journal/fitting-small-screens/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/de/journal/fitting-small-screens/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/id/journal/fitting-small-screens/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/th/journal/fitting-small-screens/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/journal/fitting-small-screens/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/journal/fitting-small-screens/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
+  <p><a class="back" href="/fr/journal/">← Journal</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="muted">오늘 어때 · ipe Studio</p>
+    <nav aria-label="Assistance"><ul class="lang-list"><li><a href="/fr/journal/">Journal</a></li><li><a href="/fr/privacy/">Politique de confidentialité</a></li><li><a href="/fr/terms/">Conditions d’utilisation</a></li><li><a href="/fr/support/">Assistance</a></li></ul></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('[data-theme-toggle]');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var r = document.documentElement;
+    var dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = dark ? 'light' : 'dark';
+    r.dataset.theme = next;
+    try { localStorage.setItem('todaydate-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

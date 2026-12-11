@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making room on a small screen · 오늘 어때</title>
+<meta name="description" content="오늘 어때 runs in 12 languages on phones as narrow as 320 points, with larger text too. Here is how we check the screens and what the text does when space runs out.">
+<meta name="theme-color" content="#f7f5ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131e19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Making room on a small screen · 오늘 어때">
+<meta property="og:description" content="오늘 어때 runs in 12 languages on phones as narrow as 320 points, with larger text too. Here is how we check the screens and what the text does when space runs out.">
+<meta property="og:url" content="https://todaydate.ipe.rest/journal/fitting-small-screens/">
+<link rel="canonical" href="https://todaydate.ipe.rest/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="en" href="https://todaydate.ipe.rest/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="ko" href="https://todaydate.ipe.rest/ko/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="ja" href="https://todaydate.ipe.rest/ja/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="zh-Hant" href="https://todaydate.ipe.rest/zh-hant/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="es" href="https://todaydate.ipe.rest/es/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="pt-BR" href="https://todaydate.ipe.rest/pt-br/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="fr" href="https://todaydate.ipe.rest/fr/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="de" href="https://todaydate.ipe.rest/de/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="id" href="https://todaydate.ipe.rest/id/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="th" href="https://todaydate.ipe.rest/th/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="vi" href="https://todaydate.ipe.rest/vi/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="tr" href="https://todaydate.ipe.rest/tr/journal/fitting-small-screens/">
+<link rel="alternate" hreflang="x-default" href="https://todaydate.ipe.rest/journal/fitting-small-screens/">
+<link rel="icon" href="/assets/icon.svg?v=20261119" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261124">
+<link rel="stylesheet" href="/assets/journal.css?v=20261126">
+<script>
+try { var s = localStorage.getItem('todaydate-theme'); if (s === 'light' || s === 'dark') document.documentElement.dataset.theme = s; } catch (e) {}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="/en/">오늘 어때</a>
+    <div class="bar-end">
+      <a class="button secondary" href="/journal/">Journal</a>
+      <button type="button" class="button secondary theme-toggle" data-theme-toggle>Theme</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap journal-post">
+  <p class="eyebrow"><a href="/journal/">Journal</a> · <time datetime="2026-12-11">2026-12-11</time></p>
+  <h1>Making room on a small screen</h1>
+  <p class="muted lead">오늘 어때 runs in 12 languages on phones as narrow as 320 points, with larger text too. Here is how we check the screens and what the text does when space runs out.</p>
+  <div class="prose">
+<p>A line that fits neatly in Korean can run a third longer in German or French, and a phone with larger text turned on has less room for any of it. 오늘 어때 ships in 12 languages, so every screen has to hold up on the smallest phones and with bigger text, not just on the device it was designed on.</p>
+<h2>A grid of screens to check</h2>
+<p>Before a release, the main screens are tested automatically across a grid: all 12 languages, at two widths, 320 points, the narrowest phone width, and 375 points, and at two text sizes, the default and 1.3 times larger. The test fails if any text is cut off or runs past the number of lines it is allowed.</p>
+<p>That grid has caught real problems. Cards on the home screen used to overlap the mode chip on small phones. The <strong>100 Days</strong> heading in the Collection broke onto a second line. Chapter banners sat too close to the character's face. Each of these was fixed, and the tests now keep watch for them.</p>
+<h2>When a line is too long</h2>
+<p>Dialogue starts at its normal size and only gets smaller, never bigger. If a line does not fit in the dialogue box, the text shrinks one step at a time down to 12 points. The size is measured against the finished line, so it does not jump while the text is still appearing, and bold text is measured as bold. If a line still does not fit at 12 points, as can happen with the largest accessibility text sizes, the box scrolls instead of cutting it off.</p>
+<p>Ending titles get similar care. A title starts large and can shrink to fit in two lines. We also check that the second line never holds only one or two characters, and in Korean, words are never split in the middle. These rules are tested with every ending title in all 12 languages, at several widths, using the real font.</p>
+<h2>Letting things wrap</h2>
+<p>Some text is better wrapped than shrunk. With larger text, the release notes titles and the buttons on the ending screen now wrap onto more lines instead of being cut off. On the home screen, if there is not enough height left for the partner cards, the whole page scrolls so the start button and Settings are still within reach.</p>
+<p>None of this is visible when it works. That is the point: the screen should simply fit, whichever phone and language you use.</p>
+  </div>
+  <ul class="lang-list journal-languages"><li><a href="/ko/journal/fitting-small-screens/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/ja/journal/fitting-small-screens/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-hant/journal/fitting-small-screens/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/journal/fitting-small-screens/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/journal/fitting-small-screens/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/fr/journal/fitting-small-screens/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/journal/fitting-small-screens/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/id/journal/fitting-small-screens/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/th/journal/fitting-small-screens/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/journal/fitting-small-screens/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/journal/fitting-small-screens/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
+  <p><a class="back" href="/journal/">← Journal</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="muted">오늘 어때 · ipe Studio</p>
+    <nav aria-label="Support"><ul class="lang-list"><li><a href="/journal/">Journal</a></li><li><a href="/en/privacy/">Privacy Policy</a></li><li><a href="/en/terms/">Terms of Use</a></li><li><a href="/en/support/">Support</a></li></ul></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('[data-theme-toggle]');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var r = document.documentElement;
+    var dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = dark ? 'light' : 'dark';
+    r.dataset.theme = next;
+    try { localStorage.setItem('todaydate-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
