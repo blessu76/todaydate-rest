@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import journal_md  # noqa: E402
 
-SITE_CSS = "/assets/site.css?v=20261124"
+SITE_CSS = "/assets/site.css?v=20261211"
 JOURNAL_CSS = "/assets/journal.css?v=20261126"
 ICON = "/assets/icon.svg?v=20261119"
 E = html.escape
