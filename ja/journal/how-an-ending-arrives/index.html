@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エンディングのカードが現れるまで · 오늘 어때</title>
+<meta name="description" content="『오늘 어때』のエンディングを彩る、最後の場面、相手の表情、浮かび上がるハート。カードにどんな動きがあり、お別れのときは何が違うのかを紹介します。">
+<meta name="theme-color" content="#f7f5ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131e19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="エンディングのカードが現れるまで · 오늘 어때">
+<meta property="og:description" content="『오늘 어때』のエンディングを彩る、最後の場面、相手の表情、浮かび上がるハート。カードにどんな動きがあり、お別れのときは何が違うのかを紹介します。">
+<meta property="og:url" content="https://todaydate.ipe.rest/ja/journal/how-an-ending-arrives/">
+<link rel="canonical" href="https://todaydate.ipe.rest/ja/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="en" href="https://todaydate.ipe.rest/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="ko" href="https://todaydate.ipe.rest/ko/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="ja" href="https://todaydate.ipe.rest/ja/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="zh-Hant" href="https://todaydate.ipe.rest/zh-hant/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="es" href="https://todaydate.ipe.rest/es/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="pt-BR" href="https://todaydate.ipe.rest/pt-br/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="fr" href="https://todaydate.ipe.rest/fr/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="de" href="https://todaydate.ipe.rest/de/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="id" href="https://todaydate.ipe.rest/id/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="th" href="https://todaydate.ipe.rest/th/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="vi" href="https://todaydate.ipe.rest/vi/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="tr" href="https://todaydate.ipe.rest/tr/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="x-default" href="https://todaydate.ipe.rest/journal/how-an-ending-arrives/">
+<link rel="icon" href="/assets/icon.svg?v=20261119" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261211">
+<link rel="stylesheet" href="/assets/journal.css?v=20261126">
+<script>
+try { var s = localStorage.getItem('todaydate-theme'); if (s === 'light' || s === 'dark') document.documentElement.dataset.theme = s; } catch (e) {}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="/ja/">오늘 어때</a>
+    <div class="bar-end">
+      <a class="button secondary" href="/ja/journal/">ジャーナル</a>
+      <button type="button" class="button secondary theme-toggle" data-theme-toggle>テーマ</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap journal-post">
+  <p class="eyebrow"><a href="/ja/journal/">ジャーナル</a> · <time datetime="2026-12-14">2026-12-14</time></p>
+  <h1>エンディングのカードが現れるまで</h1>
+  <p class="muted lead">『오늘 어때』のエンディングを彩る、最後の場面、相手の表情、浮かび上がるハート。カードにどんな動きがあり、お別れのときは何が違うのかを紹介します。</p>
+  <div class="prose">
+<p>『오늘 어때』のエンディング画面では、イラストのカードの下にエンディング名、最後のセリフ、ボタンが並びます。プレイ中の場面を描くゲームエンジン、Flameがこのカードも動かします。ここでデートの最後の背景と、相手の表情を見られます。</p>
+<h2>絵がそろうのを待つ</h2>
+<p>カードは最後の場面の背景と相手の表情を別々に読み込みます。背景は、その画像が用意できた時点でフェードインを始められます。表情とハートの演出は、二枚とも読み込みの結果が出てから始まります。画像を読み込めなかったときも演出は進みます。</p>
+<h2>背景、表情、ハート</h2>
+<p>最後の場面の背景が0.7秒かけてフェードインします。カードは角が丸く、細く明るい縁取りがあり、下に行くほど少し暗くなります。広い画面では、カードとその下の最後のセリフの枠は、どちらも幅が最大340論理ピクセルです。</p>
+<p>相手はカードの下側に0.6秒かけて現れます。半分の大きさから、少し弾むように大きくなり、背景のフェードと重なることもあります。恋人と友だちのエンディングでは笑顔に、お別れでは穏やかな普段の表情になります。静かな別れに似合う表情にしたかったのです。</p>
+<p>恋人と友だちのエンディングでは、相手が現れる間にハートも浮かびます。恋人のエンディングではピンク系と金色のハートが同時に最大22個、友だちのエンディングではミント色とピンクのハートが最大9個浮かびます。一つひとつが少し揺れながら上がり、およそ2〜3秒で消えます。二枚の画像の読み込みが終わってから最初の5秒間は新しいハートが現れ、そのあとはすでに浮かんでいるハートだけが上がっていきます。</p>
+<h2>静かなお別れ</h2>
+<p>お別れのエンディングには、ハートがひとつもありません。背景のフェードと表情だけを残し、全体が1.5秒ほどで落ち着きます。お別れのあとにハートがたくさん浮かんだら、その場面が言っていないことを語ってしまうからです。</p>
+<p>音も同じ考え方です。お別れのエンディングには静かな音、ほかの二つのエンディングには明るい音と強めの振動がつきます。</p>
+<h2>そして止まる</h2>
+<p>ハートが消えるとエンジンが止まり、最後のセリフを読んでいる間もカードの最後の絵が残ります。演出は二枚の画像の読み込みが終わった時点から最長10秒です。</p>
+<p>静かになったカードの絵と最後のセリフを、ゆっくり味わえます。</p>
+  </div>
+  <ul class="lang-list journal-languages"><li><a href="/journal/how-an-ending-arrives/" hreflang="en" lang="en">English</a></li><li><a href="/ko/journal/how-an-ending-arrives/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-hant/journal/how-an-ending-arrives/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/journal/how-an-ending-arrives/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/journal/how-an-ending-arrives/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/fr/journal/how-an-ending-arrives/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/journal/how-an-ending-arrives/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/id/journal/how-an-ending-arrives/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/th/journal/how-an-ending-arrives/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/journal/how-an-ending-arrives/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/journal/how-an-ending-arrives/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
+  <p><a class="back" href="/ja/journal/">← ジャーナル</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="muted">오늘 어때 · ipe Studio</p>
+    <nav aria-label="サポート"><ul class="lang-list"><li><a href="/ja/journal/">ジャーナル</a></li><li><a href="/ja/privacy/">プライバシーポリシー</a></li><li><a href="/ja/terms/">利用規約</a></li><li><a href="/ja/support/">サポート</a></li></ul></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('[data-theme-toggle]');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var r = document.documentElement;
+    var dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = dark ? 'light' : 'dark';
+    r.dataset.theme = next;
+    try { localStorage.setItem('todaydate-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
