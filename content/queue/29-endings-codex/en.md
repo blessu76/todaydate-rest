@@ -1,22 +1,27 @@
 ---
-title: The collection that keeps your endings
+title: "The collection that keeps your endings"
 date: 2026-12-28
-description: Every ending you reach is kept in a collection. Each character has a row, with a slot for each ending and a marker for the rooftop moment.
+description: "Every ending you reach is kept in the Ending Collection. Each character has a row, with a slot for each ending and a marker for the rooftop moment."
 category: design
-translation_of: ko
 lang: en
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
-오늘 어때 does not end when a date does. Every ending you reach is filed into a collection, so a round you finished stays somewhere you can look back at.
+오늘 어때 does not end when a date does. Every ending you reach is filed into the **Ending Collection**, so a round you finished stays somewhere you can look back at.
 
 ## A row per character
 
-The collection is a list, one row for each character. A row holds their face, their name, and three slots — one for each ending: a confession, a friendship, a quiet goodbye. An empty slot is a dashed outline with a question mark. When you reach an ending, the slot fills in with a gold edge, a star, and the name of that ending.
+The collection is a list, one row for each character. A row holds their face, their name, and three slots — one for each ending: Hearts aligned!, Just friends, and A wistful goodbye. An empty slot is a dashed outline holding three question marks. When you reach an ending, the slot fills in with a gold edge, a star, and the name of that ending.
 
-Beside the three slots sits a small round marker for the rooftop moment, the short extra scene you can stay for after a confession or a friendship. It starts as a lock and turns into a check once you have seen it.
+Beside the three slots sits a small round marker for the bonus scene, the short rooftop moment you can stay for after Hearts aligned! or Just friends. It starts as a lock and turns into a check once you have seen it. Characters whose story comes with a bonus scene have this marker; a character who does not is simply shown without it.
 
 ## Counting what is left
 
-At the top of the list, a line keeps the count: how many of the endings you have collected out of the total, and how many rooftop moments. The number is there to show what is still open rather than to press you — the collection is a record, not a score.
+At the top of the list, a line keeps the count: your endings out of the total, then your bonus scenes out of one per character. A legend under the rows says what can be collected: three endings and one bonus scene each.
 
-Characters who have their own paid story get a row in the same style, so once you open that story their endings fill the same three slots. Endings reached in a special mode, like an anniversary date, are counted on their own line, kept apart from the nine usual ones so the two are not mixed up.
+The number is there to show what is still open rather than to press you — the collection is a record, not a score.
+
+## The anniversary page
+
+Endings reached in a special mode, like an anniversary date, are counted on their own row, kept apart from the nine usual ones so the two are not mixed up. That row carries a small star per character for the endings found, and its own count.

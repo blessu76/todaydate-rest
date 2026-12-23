@@ -1,24 +1,30 @@
 ---
-title: How a round picks its five scenes
+title: "How a round picks its five scenes"
 date: 2026-12-26
-description: A date uses five scenes, one from each part of an evening. Here are the small rules that keep the five fitting together.
+description: "A date uses five scenes, one from each part of an evening. Here is what the draw guarantees, and how a pack takes over a round."
 category: design
-translation_of: ko
 lang: en
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
-Every round of 오늘 어때 is five scenes long. They come from five parts of an evening, in order: meeting, a meal, something you do together, the night, and the closing. One scene is drawn from each part, so a round always has a shape.
+Every round of 오늘 어때 is five scenes long: meeting, a meal, something you do together, the night, and the closing. One scene is drawn from each part, so a round is never left short. Behind that guarantee sit a few rules and a way of loosening them.
 
-## The rules behind the draw
+## What the draw holds
 
-Picking five scenes at random would give a mess — a night scene before lunch, or snow at a rainy-season picnic. So the draw holds a few rules.
+The draw keeps four things straight at once.
 
-- **Time only moves forward.** Scenes are marked day, evening or night, and a later one never appears before an earlier one.
-- **One season and one kind of weather per round.** Once a scene sets the season and the weather — snow, or rain, or clear — the rest of the round keeps them.
-- **Some scenes wait for another.** A scene whose line refers back to an earlier moment only appears after that moment has happened.
+- **Time moves forward.** Scenes are marked day, evening or night, and a later one is never placed before an earlier one.
+- **One season and one kind of weather.** Once a scene sets a season and a weather group — rain, or clear and snow — the rest of the round keeps them.
+- **One theme per round.** A round is either all free scenes, or it leans on a single pack you own.
+- **References wait their turn.** A scene whose line refers back to an earlier moment appears only after that moment.
 
-If the rules are too strict and no scene fits, the game relaxes them one at a time, from time, to season, to weather, to the reference rule. A round is never left short.
+When no scene fits a part, the game does not leave a gap. It loosens the rules one at a time, in a fixed order: time first, then season, then weather, then the reference rule. The last rule to give way is the one that holds a story together.
 
-## Why it matters
+## When a pack takes the round
 
-The rules are invisible when they work. You just feel that a round hangs together: the evening gets darker as it goes, the weather stays put, and a line about the rain lands after the rain. Each new scene added to the game has to declare its season, weather and time, so it slots into this system instead of breaking it.
+A pack is not woven in scene by scene. About one round in three, if you own a scene pack, that pack becomes the round's theme. In a theme round, at least half of the pack's scenes are used, chosen by the same rules as the free ones, and the free scenes fill the parts it does not reach.
+
+The pack's season and weather are set from the start of the round, so a rainy pack gives a rainy date throughout. If a pack cannot fill enough of a round, the draw tries again, and a plain round is used if none of the tries works out.
+
+An anniversary pack is different: when you turn that mode on, its scenes are fixed in their parts rather than drawn, so those three moments are the same every time.
