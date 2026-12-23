@@ -1,0 +1,27 @@
+---
+title: "Elegir con quién sales"
+description: "Antes de que empiece una cita, eliges una carta de pareja. Cada una muestra una cara, un nombre con un rol, dos palabras clave y una línea sobre la persona."
+category: design
+lang: es
+copy_review: iris
+copy_review_date: 2026-12-24
+---
+
+Una partida de 오늘 어때 empieza con la pregunta: «Elige con quién pasarás el día de hoy». Daon, Ian y Seou están en una columna de cartas. Tocar una la selecciona, y solo entonces se activa el botón **Comenzar la cita** debajo de la lista.
+
+## Lo que muestra una carta
+
+Cada carta lleva las mismas cuatro cosas, para que puedas compararlas de un vistazo.
+
+- Una cara redonda, dibujada para ese personaje.
+- Su nombre, con su rol al lado: el trabajo que hace.
+- Dos palabras clave, como un boceto rápido de su personalidad.
+- Una línea corta que marca el tono de conocerlos.
+
+La forma de la carta es fija. Lo que cambia es quién está en ella, así que un personaje nuevo encaja en el mismo lugar sin que la pantalla necesite un diseño nuevo.
+
+## Cartas bloqueadas
+
+Un personaje que tiene su propia historia de pago aparece en la misma lista, pero la carta muestra un candado en lugar de una marca hasta que abras esa historia. Su primer encuentro se puede jugar gratis como vista previa, así que puedes conocerlo una vez antes de decidir nada.
+
+Elegir una carta no es ajustar una dificultad. Es la elección de la que depende toda la noche: la misma escena puede ir distinto según quién esté al otro lado de la mesa.
