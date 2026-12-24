@@ -11,14 +11,14 @@ Một vài nhân vật trong 오늘 어때 có câu chuyện riêng, và câu ch
 
 ## Nút bấm thay đổi
 
-Trên màn hình chính, thẻ của những nhân vật này trông giống các thẻ khác, nhưng dấu kiểm bên cạnh thẻ được chọn là một ổ khóa cho đến khi câu chuyện được mở. Khi chọn một trong số họ, nút dưới danh sách ghi **Xem trước cuộc gặp đầu tiên** thay vì **Bắt đầu buổi hẹn**. Chạm vào sẽ chơi một cảnh gặp gỡ duy nhất, rồi buổi hẹn dừng ở đó thay vì tiếp tục.
+Trên màn hình chính, thẻ của những nhân vật này trông giống các thẻ khác, nhưng dấu kiểm bên cạnh thẻ được chọn là một ổ khóa cho đến khi câu chuyện được mở. Khi chọn một trong số họ, nút dưới danh sách ghi **Chơi thử lần gặp đầu** thay vì **Bắt đầu hẹn hò**. Chạm vào sẽ chơi một cảnh gặp gỡ duy nhất, rồi buổi hẹn dừng ở đó thay vì tiếp tục.
 
 ## Sau cuộc gặp
 
-Khi cảnh xem trước kết thúc, một màn hình ngắn hiện ra. Nó cho thấy nhân vật, tên câu chuyện của họ, và dòng chữ "Bạn đã hoàn thành cuộc gặp đầu tiên." Từ đây bạn có thể mở câu chuyện, hoặc lùi lại một bước.
+Khi cảnh xem trước kết thúc, một màn hình ngắn hiện ra. Nó cho thấy nhân vật, tên câu chuyện của họ, và dòng chữ "Bạn đã hoàn thành lần gặp đầu." Từ đây bạn có thể mở câu chuyện, hoặc lùi lại một bước.
 
 - Nút chính mở câu chuyện với số điểm cần có. Nếu đã mở rồi, chính nút đó chỉ đơn giản bắt đầu buổi hẹn.
 - Nếu thiếu điểm, một nút thứ hai dẫn tới các gói điểm, và trò chơi nói rõ điều đó ở một dòng dưới nút.
-- **Quay lại danh sách đối tác** đưa bạn về danh sách, mà không tiêu gì cả.
+- **Quay lại chọn nhân vật** đưa bạn về danh sách, mà không tiêu gì cả.
 
 Bản xem trước không bao giờ tính phí bạn. Nó kết thúc trước câu chuyện, nên cuộc gặp đầu tiên là một cái nhìn công bằng về người ngồi đối diện bàn.

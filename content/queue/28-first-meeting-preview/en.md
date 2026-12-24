@@ -18,8 +18,8 @@ On the home screen, the cards for these characters look the same as the others, 
 
 When the preview scene ends, a short screen takes over. It shows the character, the title of their story, and the line, "You've finished the first meeting." From here you can open the story, or step back.
 
-- The main button opens the story for the points it costs. If you already have it open, the same button simply starts the date.
-- If you are short on points, a second button leads to the point packs, and the game says so in a line under the button.
+- The large button opens the story for the points it costs. If you already have it open, the same button simply starts the date.
+- If you open the story and are short on points, a second button leads to the point packs, and the game says so in a line under the button.
 - **Back to partners** returns you to the list, with nothing spent.
 
 The preview never charges you. It ends before the story does, so a first meeting is a fair look at who is across the table.

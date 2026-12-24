@@ -11,14 +11,14 @@ Ein paar Figuren in 오늘 어때 bringen ihre eigene Geschichte mit, und diese 
 
 ## Die Schaltfläche ändert sich
 
-Auf dem Startbildschirm sehen die Karten dieser Figuren aus wie die anderen, doch das Häkchen neben einer ausgewählten Karte ist ein Schloss, bis die Geschichte offen ist. Ist eine von ihnen ausgewählt, heißt die Schaltfläche unter der Liste **Erste Begegnung ansehen** statt **Date starten**. Ein Tippen spielt eine einzelne Begegnungsszene, dann hält das Date dort an, statt weiterzulaufen.
+Auf dem Startbildschirm sehen die Karten dieser Figuren aus wie die anderen, doch das Häkchen neben einer ausgewählten Karte ist ein Schloss, bis die Geschichte offen ist. Ist eine von ihnen ausgewählt, heißt die Schaltfläche unter der Liste **Erstes Treffen ausprobieren** statt **Date starten**. Ein Tippen spielt eine einzelne Begegnungsszene, dann hält das Date dort an, statt weiterzulaufen.
 
 ## Nach der Begegnung
 
-Wenn die Vorschauszene endet, übernimmt ein kurzer Bildschirm. Er zeigt die Figur, den Titel ihrer Geschichte und den Satz „Du hast die erste Begegnung abgeschlossen." Von hier kannst du die Geschichte öffnen oder einen Schritt zurückgehen.
+Wenn die Vorschauszene endet, übernimmt ein kurzer Bildschirm. Er zeigt die Figur, den Titel ihrer Geschichte und den Satz „Das erste Treffen ist vorbei." Von hier kannst du die Geschichte öffnen oder einen Schritt zurückgehen.
 
 - Die Hauptschaltfläche öffnet die Geschichte für die Punkte, die sie kostet. Ist sie schon offen, startet dieselbe Schaltfläche einfach das Date.
 - Reichen die Punkte nicht, führt eine zweite Schaltfläche zu den Punktepaketen, und das Spiel sagt es in einer Zeile unter der Schaltfläche.
-- **Zurück zu den Partnern** bringt dich zur Liste zurück, ohne dass etwas ausgegeben wurde.
+- **Zurück zur Auswahl** bringt dich zur Liste zurück, ohne dass etwas ausgegeben wurde.
 
 Die Vorschau kostet dich nie etwas. Sie endet, bevor die Geschichte endet, damit eine erste Begegnung ein fairer Blick auf den Menschen am Tisch ist.

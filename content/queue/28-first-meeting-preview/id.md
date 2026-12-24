@@ -11,14 +11,14 @@ Beberapa karakter di 오늘 어때 punya cerita sendiri, dan cerita itu perlu di
 
 ## Tombolnya berubah
 
-Di layar utama, kartu karakter-karakter ini tampak sama seperti yang lain, tapi tanda centang di samping kartu yang dipilih berupa gembok sampai ceritanya dibuka. Saat salah satunya dipilih, tombol di bawah daftar bertuliskan **Pratinjau perjumpaan pertama** alih-alih **Mulai kencan**. Menekannya memainkan satu adegan perjumpaan, lalu kencannya berhenti di situ alih-alih berlanjut.
+Di layar utama, kartu karakter-karakter ini tampak sama seperti yang lain, tapi tanda centang di samping kartu yang dipilih berupa gembok sampai ceritanya dibuka. Saat salah satunya dipilih, tombol di bawah daftar bertuliskan **Coba pertemuan pertama** alih-alih **Mulai kencan**. Menekannya memainkan satu adegan perjumpaan, lalu kencannya berhenti di situ alih-alih berlanjut.
 
 ## Setelah perjumpaan
 
-Saat adegan pratinjau selesai, layar singkat menggantikannya. Layar itu menampilkan karakternya, judul ceritanya, dan kalimat, "Kamu telah menyelesaikan perjumpaan pertama." Dari sini kamu bisa membuka ceritanya, atau melangkah mundur.
+Saat adegan pratinjau selesai, layar singkat menggantikannya. Layar itu menampilkan karakternya, judul ceritanya, dan kalimat, "Pertemuan pertamamu sudah selesai." Dari sini kamu bisa membuka ceritanya, atau melangkah mundur.
 
 - Tombol utama membuka ceritanya dengan poin yang dibutuhkan. Kalau sudah terbuka, tombol yang sama langsung memulai kencan.
 - Kalau poinmu kurang, tombol kedua mengarah ke paket poin, dan permainan mengatakannya di satu baris di bawah tombol.
-- **Kembali ke daftar pasangan** mengembalikanmu ke daftar, tanpa memakai apa pun.
+- **Kembali ke pilihan** mengembalikanmu ke daftar, tanpa memakai apa pun.
 
 Pratinjau tidak pernah menagihmu. Ia berakhir sebelum ceritanya usai, jadi perjumpaan pertama adalah gambaran yang adil tentang siapa yang duduk di seberang meja.

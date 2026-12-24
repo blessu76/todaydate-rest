@@ -11,14 +11,14 @@ Quelques personnages de 오늘 어때 ont leur propre histoire, et cette histoir
 
 ## Le bouton change
 
-Sur l’écran d’accueil, les cartes de ces personnages ressemblent aux autres, mais la coche à côté d’une carte sélectionnée est un cadenas tant que l’histoire n’est pas ouverte. Avec l’un d’eux sélectionné, le bouton sous la liste indique **Voir la première rencontre** au lieu de **Commencer le rendez-vous**. Un appui joue une seule scène de rencontre, puis le rendez-vous s’arrête là au lieu de continuer.
+Sur l’écran d’accueil, les cartes de ces personnages ressemblent aux autres, mais la coche à côté d’une carte sélectionnée est un cadenas tant que l’histoire n’est pas ouverte. Avec l’un d’eux sélectionné, le bouton sous la liste indique **Essayer la première rencontre** au lieu de **Commencer le rendez-vous**. Un appui joue une seule scène de rencontre, puis le rendez-vous s’arrête là au lieu de continuer.
 
 ## Après la rencontre
 
-Quand la scène de l’aperçu se termine, un court écran prend le relais. Il montre le personnage, le titre de son histoire et la phrase « Vous avez terminé la première rencontre. » D’ici, vous pouvez ouvrir l’histoire ou revenir en arrière.
+Quand la scène de l’aperçu se termine, un court écran prend le relais. Il montre le personnage, le titre de son histoire et la phrase « La première rencontre est terminée. » D’ici, vous pouvez ouvrir l’histoire ou revenir en arrière.
 
 - Le bouton principal ouvre l’histoire pour les points qu’elle coûte. Si elle est déjà ouverte, ce même bouton lance simplement le rendez-vous.
 - S’il vous manque des points, un second bouton mène aux packs de points, et le jeu le précise dans une ligne sous le bouton.
-- **Retour aux partenaires** vous ramène à la liste, sans rien dépenser.
+- **Revenir au choix** vous ramène à la liste, sans rien dépenser.
 
 L’aperçu ne vous facture jamais. Il s’arrête avant la fin de l’histoire, si bien qu’une première rencontre est un aperçu honnête de la personne en face.
