@@ -7,14 +7,14 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Một lượt 오늘 어때 bắt đầu bằng câu hỏi: "Chọn người bạn sẽ dành ngày hôm nay cùng." Daon, Ian và Seou nằm trong một cột thẻ. Chạm vào một thẻ là chọn nó, và chỉ khi đó nút **Bắt đầu buổi hẹn** bên dưới danh sách mới bật lên.
+Một lượt 오늘 어때 bắt đầu bằng câu hỏi: "Chọn người bạn sẽ dành hôm nay cùng." Daon, Ian và Seou nằm trong một cột thẻ. Chạm vào một thẻ là chọn nó, và chỉ khi đó nút **Bắt đầu hẹn hò** bên dưới danh sách mới bật lên.
 
 ## Một tấm thẻ hiện những gì
 
 Mỗi thẻ mang đúng bốn thứ giống nhau, để bạn so sánh trong nháy mắt.
 
 - Một gương mặt tròn, được vẽ cho nhân vật đó.
-- Tên, kèm vai trò bên cạnh — công việc họ làm.
+- Tên, kèm vai trò bên cạnh — họ làm gì hoặc bạn quen họ thế nào.
 - Hai từ khóa, như bản phác nhanh về tính cách.
 - Một dòng ngắn định hình cảm giác khi gặp họ.
 

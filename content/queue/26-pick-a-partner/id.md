@@ -7,14 +7,14 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Satu ronde 오늘 어때 dimulai dengan pertanyaan, "Pilih dengan siapa kamu akan menghabiskan hari ini." Daon, Ian, dan Seou tersusun dalam kolom kartu. Menekan salah satunya memilihnya, dan barulah tombol **Mulai kencan** di bawah daftar menjadi aktif.
+Satu ronde 오늘 어때 dimulai dengan pertanyaan, "Pilih dengan siapa kamu menghabiskan hari ini." Daon, Ian, dan Seou tersusun dalam kolom kartu. Menekan salah satunya memilihnya, dan barulah tombol **Mulai kencan** di bawah daftar menjadi aktif.
 
 ## Apa yang ditampilkan sebuah kartu
 
 Tiap kartu membawa empat hal yang sama, supaya kamu bisa membandingkannya sekilas.
 
 - Wajah bulat, digambar untuk karakter itu.
-- Namanya, dengan perannya di sampingnya — pekerjaan yang ia geluti.
+- Namanya, dengan perannya di sampingnya — pekerjaan atau hubunganmu dengannya.
 - Dua kata kunci, seperti sketsa cepat kepribadiannya.
 - Satu baris singkat yang menentukan suasana bertemu dengannya.
 

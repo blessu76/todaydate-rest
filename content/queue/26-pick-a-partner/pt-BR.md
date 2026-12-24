@@ -7,14 +7,14 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Uma rodada de 오늘 어때 começa com a pergunta: "Escolha com quem você vai passar o dia de hoje." Daon, Ian e Seou ficam numa coluna de cartas. Tocar em uma a seleciona, e só então o botão **Começar o encontro** abaixo da lista fica ativo.
+Uma rodada de 오늘 어때 começa com a pergunta: "Escolha com quem você vai passar o dia." Daon, Ian e Seou ficam numa coluna de cartas. Tocar em uma a seleciona, e só então o botão **Começar o encontro** abaixo da lista fica ativo.
 
 ## O que uma carta mostra
 
 Cada carta traz as mesmas quatro coisas, para você compará-las de relance.
 
 - Um rosto redondo, desenhado para aquele personagem.
-- O nome, com o papel ao lado — o trabalho que a pessoa faz.
+- O nome, com o papel ao lado — o que a pessoa faz ou como você a conhece.
 - Duas palavras-chave, como um esboço rápido da personalidade.
 - Uma frase curta que define o clima de conhecê-la.
 

@@ -14,7 +14,7 @@ Bir 오늘 어때 turu, "Bugünü kiminle geçireceğini seç" sorusuyla başlar
 Her kart aynı dört şeyi taşır, böylece bir bakışta karşılaştırabilirsin.
 
 - O karakter için çizilmiş yuvarlak bir yüz.
-- Adı ve yanında rolü — yaptığı iş.
+- Adı ve yanında rolü — ne yaptığı ya da onu nereden tanıdığın.
 - Kişiliğinin hızlı bir taslağı gibi iki anahtar kelime.
 - O kişiyle tanışmanın havasını belirleyen kısa bir satır.
 

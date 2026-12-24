@@ -15,7 +15,7 @@ A round of 오늘 어때 begins with the question, "Pick who you'll spend today 
 Each card carries the same four things, so you can compare them at a glance.
 
 - A round face, drawn for that character.
-- Their name, with their role beside it — the work they do.
+- Their name, with their role beside it — what they do, or how you know them.
 - Two keywords, like a quick sketch of their personality.
 - One short line that sets the mood of meeting them.
 

@@ -7,14 +7,14 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Eine Runde 오늘 어때 beginnt mit der Frage: „Wähl, mit wem du heute Zeit verbringst." Daon, Ian und Seou sitzen in einer Spalte aus Karten. Tippst du eine an, wird sie ausgewählt, und erst dann wird die Schaltfläche **Date starten** unter der Liste aktiv.
+Eine Runde 오늘 어때 beginnt mit der Frage: „Wähle, mit wem du den Tag verbringst.“ Daon, Ian und Seou sitzen in einer Spalte aus Karten. Tippst du eine an, wird sie ausgewählt, und erst dann wird die Schaltfläche **Date starten** unter der Liste aktiv.
 
 ## Was eine Karte zeigt
 
 Jede Karte trägt dieselben vier Dinge, damit du sie auf einen Blick vergleichen kannst.
 
 - Ein rundes Gesicht, für diese Figur gezeichnet.
-- Ihren Namen mit ihrer Rolle daneben — die Arbeit, die sie macht.
+- Ihren Namen mit ihrer Rolle daneben — was sie macht oder woher du sie kennst.
 - Zwei Stichwörter, wie eine schnelle Skizze ihrer Persönlichkeit.
 - Eine kurze Zeile, die die Stimmung des Treffens setzt.
 

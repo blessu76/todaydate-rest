@@ -7,16 +7,16 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Una partida de 오늘 어때 empieza con la pregunta: «Elige con quién pasarás el día de hoy». Daon, Ian y Seou están en una columna de cartas. Tocar una la selecciona, y solo entonces se activa el botón **Comenzar la cita** debajo de la lista.
+Una partida de 오늘 어때 empieza con la pregunta: «Elige con quién pasarás el día». Daon, Ian y Seou están en una columna de cartas. Tocar una la selecciona, y solo entonces se activa el botón **Empezar la cita** debajo de la lista.
 
 ## Lo que muestra una carta
 
 Cada carta lleva las mismas cuatro cosas, para que puedas compararlas de un vistazo.
 
 - Una cara redonda, dibujada para ese personaje.
-- Su nombre, con su rol al lado: el trabajo que hace.
+- Su nombre, con su rol al lado: a qué se dedica o cómo la conoces.
 - Dos palabras clave, como un boceto rápido de su personalidad.
-- Una línea corta que marca el tono de conocerlos.
+- Una línea corta que marca el tono de conocerlo.
 
 La forma de la carta es fija. Lo que cambia es quién está en ella, así que un personaje nuevo encaja en el mismo lugar sin que la pantalla necesite un diseño nuevo.
 
