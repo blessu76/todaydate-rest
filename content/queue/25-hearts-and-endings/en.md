@@ -22,6 +22,6 @@ Each ending shows a line written for that character and that outcome, so the sam
 
 ## Stars, the rooftop, and the collection
 
-Hearts aligned! is worth three stars, Just friends two, and A wistful goodbye one. After Hearts aligned! or Just friends you can stay for one more free scene — a short rooftop moment that A wistful goodbye does not unlock. Each partner has three endings and one bonus scene to find, and everything you reach is kept in the Ending Collection.
+Hearts aligned! is worth three stars, Just friends two, and A wistful goodbye one. After Hearts aligned! or Just friends you can stay for one more free scene — a short rooftop moment that A wistful goodbye does not unlock. Every partner has three endings to find, and Daon, Ian and Seou each have one bonus scene as well, and everything you reach is kept in the Ending Collection.
 
 The point of the meter is not to fail you. It is to make each reply carry a little weight, so the ending feels like something you built.

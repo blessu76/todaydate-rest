@@ -1,6 +1,6 @@
 ---
 title: "Corazones, y las tres formas en que puede terminar una cita"
-description: "Cada respuesta mueve el medidor de corazones. Dónde quede decide uno de tres finales: ¡Corazones sincronizados!, Solo amigos o Un adiós melancólico."
+description: "Cada respuesta mueve el medidor de corazones. Dónde quede decide uno de tres finales: ¡Corazones en sintonía!, Solo amistad o Un adiós agridulce."
 category: product
 lang: es
 copy_review: iris
@@ -13,14 +13,14 @@ En 오늘 어때, una cita empieza con Afecto en 2 de 10, y cada escena termina 
 
 El juego compara los corazones finales con dos umbrales y elige uno de tres finales.
 
-- **¡Corazones sincronizados!** — en 9 o más, la otra persona dice lo que siente.
-- **Solo amigos** — de 4 a 8. La cita va bien, pero se queda en lo amistoso.
-- **Un adiós melancólico** — en 3 o menos. La cita termina antes de empezar de verdad.
+- **¡Corazones en sintonía!** — en 9 o más, la otra persona dice lo que siente.
+- **Solo amistad** — de 4 a 8. La cita va bien, pero se queda en lo amistoso.
+- **Un adiós agridulce** — en 3 o menos. La cita termina antes de empezar de verdad.
 
 Cada final muestra una frase escrita para ese personaje y ese desenlace, así que la misma persona puede terminar una noche de tres formas distintas. La pantalla del final nombra el que alcanzaste.
 
 ## Estrellas, la azotea y la colección
 
-¡Corazones sincronizados! vale tres estrellas, Solo amigos dos, y Un adiós melancólico una. Después de ¡Corazones sincronizados! o Solo amigos puedes quedarte para una escena gratis más: un breve momento en la azotea que Un adiós melancólico no desbloquea. Cada pareja tiene tres finales y una escena extra por descubrir, y todo lo que alcanzas se guarda en la Colección de Finales.
+¡Corazones en sintonía! vale tres estrellas, Solo amistad dos, y Un adiós agridulce una. Después de ¡Corazones en sintonía! o Solo amistad puedes quedarte para una escena gratis más: un breve momento en la azotea que Un adiós agridulce no desbloquea. Cada persona tiene tres finales por descubrir, y Daon, Ian y Seou también tienen una escena extra cada uno, y todo lo que alcanzas se guarda en la Colección de finales.
 
 El medidor no está para hacerte fracasar. Está para que cada respuesta tenga un poco de peso, para que el final se sienta como algo que tú construiste.
