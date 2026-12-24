@@ -7,7 +7,7 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-In 오늘 어때 beginnt ein Date mit Zuneigung bei 2 von 10, und jede Szene endet mit einer Antwort. Eine Antwort, die dem anderen gefällt, gibt zwei Herzen dazu. Eine, die nicht gefällt, nimmt eines weg. Eine dazwischen ändert nichts. Bis zur letzten Szene entscheidet diese kleine laufende Summe, wie der Abend ausgeht.
+In 오늘 어때 beginnt ein Date mit Zuneigung bei 2 von 10, und jede Szene endet mit einer Auswahl. Eine Antwort, die dem anderen gefällt, gibt zwei Herzen dazu. Eine, die nicht gefällt, nimmt eines weg. Eine dazwischen ändert nichts. Bis zur letzten Szene entscheidet diese kleine laufende Summe, wie der Abend ausgeht.
 
 ## Drei Enden
 

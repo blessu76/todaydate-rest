@@ -22,6 +22,6 @@ Kartın biçimi sabittir. Değişen, üzerinde kimin olduğudur; böylece yeni b
 
 ## Kilitli kartlar
 
-Kendi ücretli hikâyesi olan bir karakter de aynı listede görünür, ama o hikâyeyi açana kadar kart işaret yerine bir kilit gösterir. İlk karşılaşmaları önizleme olarak ücretsiz oynanabilir, yani bir şeye karar vermeden önce onunla bir kez tanışabilirsin.
+Kendi ücretli hikâyesi olan bir karakter de aynı listede görünür, ama o hikâyeyi açana kadar kart onay işareti yerine bir kilit gösterir. İlk karşılaşmaları önizleme olarak ücretsiz oynanabilir, yani bir şeye karar vermeden önce onunla bir kez tanışabilirsin.
 
 Bir kart seçmek zorluk ayarı değildir. Bütün gecenin bağlı olduğu seçimdir: aynı sahne, masanın karşısında kimin oturduğuna göre farklı ilerleyebilir.
