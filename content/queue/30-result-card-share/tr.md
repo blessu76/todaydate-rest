@@ -12,7 +12,7 @@ copy_review_date: 2026-12-24
 
 ## Kartta neler var
 
-**Sonucu paylaş** düğmesine basmak, son ekranında zaten olanlardan küçük bir kart çizer; yukarıdan aşağıya: oyunun başlığı, sonun türü, adı, yalnızca kazanılanların yandığı üç yıldız, karakterin adı, son cümlesi ve bitirdiğin yakınlık. Kartın altındaki adres **todaydate.ipe.rest** yazar.
+**Sonucu paylaş** düğmesine basmak, son ekranında zaten olanlardan küçük bir kart çizer; yukarıdan aşağıya: oyunun başlığı, sonun türü, adı, yalnızca kazanılanların yandığı üç yıldız, karakterin adı, son cümlesi ve buluşmayı bitirdiğin andaki yakınlık. Kartın altındaki adreste **todaydate.ipe.rest** yazar.
 
 Kart, telefon gönderisinin oranı olan 4’e 5 biçiminde bir görüntüye çevrilir ve telefonun kendi paylaşım sayfasına verilir; böylece bir mesaja ya da telefonun sunduğu herhangi bir yere gidebilir. Yanında kısa bir satır gider: ulaştığın son, denemeye bir davet ve bağlantı.
 

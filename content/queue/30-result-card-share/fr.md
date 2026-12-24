@@ -20,4 +20,4 @@ La carte est transformée en image au format 4 sur 5, la proportion d’une publ
 
 La carte n’utilise que ce que l’écran de fin connaît. Rien de plus n’est cherché, et rien n’est envoyé. L’image est dessinée sur l’appareil et confiée directement à la feuille de partage, et la copie qui reste dans un dossier temporaire est effacée dès que la feuille se ferme. Si la feuille de partage ne peut pas s’ouvrir, ou si l’image ne peut pas être faite, une courte note apparaît sous le bouton et disparaît au prochain appui. Les autres boutons continuent de fonctionner dans tous les cas.
 
-Nous avons gardé la carte sobre à dessein. C’est un petit souvenir d’une fin, pas une affiche, et cela doit être quelque chose que vous ne verriez pas d’un mauvais œil qu’un ami voie.
+Nous avons gardé la carte sobre à dessein. C’est un petit souvenir d’une fin, pas une affiche, et vous devriez pouvoir la montrer à un ami sans gêne.

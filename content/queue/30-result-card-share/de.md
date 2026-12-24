@@ -1,7 +1,7 @@
 ---
 title: "Die Karte, die du teilen kannst, wenn ein Date endet"
 date: 2026-12-29
-description: "Am Ende eines Dates kann der Enden-Bildschirm eine kleine Ergebniskarte zeichnen und an das Teilen-Menü deines Telefons übergeben. Hier steht, was darauf ist."
+description: "Am Ende eines Dates kann der Endbildschirm eine kleine Ergebniskarte zeichnen und an das Teilen-Menü deines Telefons übergeben. Hier steht, was darauf ist."
 category: design
 lang: de
 copy_review: iris
@@ -12,9 +12,9 @@ Wenn ein Date in 오늘 어때 sein Ende erreicht, zeigt der Bildschirm die Figu
 
 ## Was auf der Karte steht
 
-Ein Druck auf **Ergebnis teilen** zeichnet aus dem, was schon auf dem Enden-Bildschirm steht, eine kleine Karte, von oben nach unten: den Titel des Spiels, die Art des Endes, seinen Namen, drei Sterne mit nur den verdienten leuchtend, den Namen der Figur, ihren letzten Satz und die Zuneigung, mit der du abgeschlossen hast. Die Adresse am unteren Rand liest **todaydate.ipe.rest**.
+Ein Druck auf **Ergebnis teilen** zeichnet aus dem, was schon auf dem Enden-Bildschirm steht, eine kleine Karte, von oben nach unten: den Titel des Spiels, die Art des Endes, seinen Namen, drei Sterne mit nur den verdienten leuchtend, den Namen der Figur, ihren letzten Satz und die Zuneigung, mit der du abgeschlossen hast. Die Adresse am unteren Rand lautet **todaydate.ipe.rest**.
 
-Die Karte wird als Bild im Verhältnis 4 zu 5 gemacht, dem Format eines Telefon-Posts, und an das eigene Teilen-Menü des Telefons übergeben, damit sie in eine Nachricht oder überallhin gehen kann, was das Telefon anbietet. Eine kurze Zeile reist mit: das erreichte Ende, eine Einladung zum Ausprobieren und der Link.
+Die Karte wird als Bild im Verhältnis 4 zu 5 gemacht, dem Format eines Telefon-Posts, und an das eigene Teilen-Menü des Telefons übergeben, damit sie in eine Nachricht oder überallhin gehen kann, wo das Telefon es anbietet. Eine kurze Zeile reist mit: das erreichte Ende, eine Einladung zum Ausprobieren und der Link.
 
 ## Auf dem Gerät gemacht
 

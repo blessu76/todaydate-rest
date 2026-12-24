@@ -12,7 +12,7 @@ When a date in 오늘 어때 reaches its ending, the screen shows the character,
 
 ## What the card holds
 
-Pressing **Share result** draws a small card from what is already on the ending screen, top to bottom: the game's title, the kind of ending, its name, three stars with only the ones earned lit, the character's name, their last line, and the affection you finished with. The host of the address along the bottom reads **todaydate.ipe.rest**.
+Pressing **Share result** draws a small card from what is already on the ending screen, top to bottom: the game's title, the kind of ending, its name, three stars with only the ones earned lit, the character's name, their last line, and the affection you finished with. The address along the bottom reads **todaydate.ipe.rest**.
 
 The card is made into an image in a 4 by 5 shape, the proportion of a phone post, and handed to the phone's own share sheet, so it can go to a message or anywhere else the phone offers. A short line travels with it: the ending you reached, an invitation to try, and the link.
 
