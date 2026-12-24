@@ -8,7 +8,7 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Os pontos no 오늘 어때 não são um único número que sobe e desce. São uma lista de registros, cada um uma linha que soma ou gasta pontos. O que o aplicativo mostra como seu saldo é simplesmente a soma dessa lista. Se um registro faltar, o saldo mostra. Guardar a lista inteira em vez de um número corrente faz o saldo nunca poder se afastar do que de fato aconteceu.
+Os pontos no 오늘 어때 não são um único número que sobe e desce. São uma lista de registros, cada um uma linha que soma ou gasta pontos. O que o aplicativo mostra como seu saldo é simplesmente a soma dessa lista. Se um registro faltar, o saldo mostra. Guardar a lista inteira em vez de um único número que vai mudando faz o saldo nunca poder se afastar do que de fato aconteceu.
 
 ## Cada registro é escrito uma vez
 

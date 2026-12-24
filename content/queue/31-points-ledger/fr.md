@@ -8,7 +8,7 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Les points dans 오늘 어때 ne sont pas un nombre unique qui monte et descend. C’est une liste d’écritures, chacune une ligne qui ajoute ou dépense des points. Ce que l’application affiche comme votre solde n’est que la somme de cette liste. Si une écriture manque, le solde le montre. Tenir toute la liste plutôt qu’un nombre courant fait que le solde ne peut jamais s’écarter de ce qui s’est réellement passé.
+Les points dans 오늘 어때 ne sont pas un nombre unique qui monte et descend. C’est une liste d’écritures, chacune une ligne qui ajoute ou dépense des points. Ce que l’application affiche comme votre solde n’est que la somme de cette liste. Si une écriture manque, le solde le montre. Tenir toute la liste plutôt qu’un seul nombre mis à jour au fil du temps fait que le solde ne peut jamais s’écarter de ce qui s’est réellement passé.
 
 ## Chaque écriture est inscrite une fois
 
