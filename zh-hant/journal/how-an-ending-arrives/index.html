@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>結局卡片如何登場 · 오늘 어때</title>
+<meta name="description" content="《오늘 어때》的結局卡片上有最後一幕、對方的表情，有時還有飄起的愛心。來看看畫面如何動起來，以及告別結局有什麼不同。">
+<meta name="theme-color" content="#f7f5ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131e19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="結局卡片如何登場 · 오늘 어때">
+<meta property="og:description" content="《오늘 어때》的結局卡片上有最後一幕、對方的表情，有時還有飄起的愛心。來看看畫面如何動起來，以及告別結局有什麼不同。">
+<meta property="og:url" content="https://todaydate.ipe.rest/zh-hant/journal/how-an-ending-arrives/">
+<link rel="canonical" href="https://todaydate.ipe.rest/zh-hant/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="en" href="https://todaydate.ipe.rest/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="ko" href="https://todaydate.ipe.rest/ko/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="ja" href="https://todaydate.ipe.rest/ja/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="zh-Hant" href="https://todaydate.ipe.rest/zh-hant/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="es" href="https://todaydate.ipe.rest/es/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="pt-BR" href="https://todaydate.ipe.rest/pt-br/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="fr" href="https://todaydate.ipe.rest/fr/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="de" href="https://todaydate.ipe.rest/de/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="id" href="https://todaydate.ipe.rest/id/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="th" href="https://todaydate.ipe.rest/th/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="vi" href="https://todaydate.ipe.rest/vi/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="tr" href="https://todaydate.ipe.rest/tr/journal/how-an-ending-arrives/">
+<link rel="alternate" hreflang="x-default" href="https://todaydate.ipe.rest/journal/how-an-ending-arrives/">
+<link rel="icon" href="/assets/icon.svg?v=20261119" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261211">
+<link rel="stylesheet" href="/assets/journal.css?v=20261126">
+<script>
+try { var s = localStorage.getItem('todaydate-theme'); if (s === 'light' || s === 'dark') document.documentElement.dataset.theme = s; } catch (e) {}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="/zh-hant/">오늘 어때</a>
+    <div class="bar-end">
+      <a class="button secondary" href="/zh-hant/journal/">開發日誌</a>
+      <button type="button" class="button secondary theme-toggle" data-theme-toggle>主題</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap journal-post">
+  <p class="eyebrow"><a href="/zh-hant/journal/">開發日誌</a> · <time datetime="2026-12-14">2026-12-14</time></p>
+  <h1>結局卡片如何登場</h1>
+  <p class="muted lead">《오늘 어때》的結局卡片上有最後一幕、對方的表情，有時還有飄起的愛心。來看看畫面如何動起來，以及告別結局有什麼不同。</p>
+  <div class="prose">
+<p>在《오늘 어때》的結局畫面，插畫卡片下方是結局名稱、最後一句台詞和按鈕。遊玩時負責繪製場景的遊戲引擎 Flame，也讓這張卡片動起來。你可以在這裡再看一眼約會的最後一幕，看看對方的表情。</p>
+<h2>等圖片準備好</h2>
+<p>卡片會分開載入最後一幕的背景和對方的表情圖。背景圖一準備好，就可以開始淡入。表情和愛心的動畫會等兩張圖都有了載入結果才開始，即使圖片載入失敗，演出也會繼續。</p>
+<h2>背景、表情和愛心</h2>
+<p>最後一幕的背景會花 0.7 秒淡入。卡片是圓角的，有一圈細細的亮色邊框，越往下越暗。在較寬的螢幕上，卡片和下方最後一句台詞的方框，寬度都以 340 個邏輯像素為上限。</p>
+<p>對方會在卡片底部花 0.6 秒出現，從一半大小微微彈開，有時和背景淡入同時進行。戀人和朋友結局會看到笑容，告別時則是平常那張安靜的臉。我們希望那個表情適合一場平靜的道別。</p>
+<p>在戀人和朋友結局裡，對方的表情出現時，愛心也開始往上飄。戀人結局同時最多有 22 顆粉色系和金色的愛心，朋友結局則最多有 9 顆薄荷色和粉色的愛心。每顆愛心微微搖晃，約兩到三秒後淡去。兩張圖載入結束後的前五秒，還會有新的愛心出現。之後，就只剩原本在空中的愛心繼續往上飄。</p>
+<h2>安靜的道別</h2>
+<p>告別結局完全沒有愛心。只保留背景淡入和表情，整體大約一秒半就安定下來。告別之後如果飄出一大片愛心，就會說出那個場景沒有說的話。</p>
+<p>聲音也是同樣的想法。告別結局用比較安靜的音效，另外兩種結局則是更明亮的音效，搭配更強的震動。</p>
+<h2>然後停下來</h2>
+<p>愛心淡去後，引擎會暫停，讓最後一格畫面留在螢幕上，陪你讀完最後一句台詞。整段演出從兩張圖載入結束時算起，最多十秒。</p>
+<p>卡片安靜下來，你可以慢慢看那幅畫和最後一句台詞。</p>
+  </div>
+  <ul class="lang-list journal-languages"><li><a href="/journal/how-an-ending-arrives/" hreflang="en" lang="en">English</a></li><li><a href="/ko/journal/how-an-ending-arrives/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/ja/journal/how-an-ending-arrives/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/es/journal/how-an-ending-arrives/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/journal/how-an-ending-arrives/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/fr/journal/how-an-ending-arrives/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/journal/how-an-ending-arrives/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/id/journal/how-an-ending-arrives/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/th/journal/how-an-ending-arrives/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/journal/how-an-ending-arrives/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/journal/how-an-ending-arrives/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
+  <p><a class="back" href="/zh-hant/journal/">← 開發日誌</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="muted">오늘 어때 · ipe Studio</p>
+    <nav aria-label="支援"><ul class="lang-list"><li><a href="/zh-hant/journal/">開發日誌</a></li><li><a href="/zh-hant/privacy/">隱私權政策</a></li><li><a href="/zh-hant/terms/">使用條款</a></li><li><a href="/zh-hant/support/">支援</a></li></ul></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('[data-theme-toggle]');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var r = document.documentElement;
+    var dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = dark ? 'light' : 'dark';
+    r.dataset.theme = next;
+    try { localStorage.setItem('todaydate-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

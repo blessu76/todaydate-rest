@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이트가 들리고 느껴지는 방식 · 오늘 어때</title>
+<meta name="description" content="「오늘 어때」에서는 답을 고르거나 엔딩에 닿을 때 짧은 소리와 가벼운 진동이 납니다. 어떻게 만들었는지, 설정에서 어떻게 끄는지 소개합니다.">
+<meta name="theme-color" content="#f7f5ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131e19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="데이트가 들리고 느껴지는 방식 · 오늘 어때">
+<meta property="og:description" content="「오늘 어때」에서는 답을 고르거나 엔딩에 닿을 때 짧은 소리와 가벼운 진동이 납니다. 어떻게 만들었는지, 설정에서 어떻게 끄는지 소개합니다.">
+<meta property="og:url" content="https://todaydate.ipe.rest/ko/journal/sound-and-touch/">
+<link rel="canonical" href="https://todaydate.ipe.rest/ko/journal/sound-and-touch/">
+<link rel="alternate" hreflang="en" href="https://todaydate.ipe.rest/journal/sound-and-touch/">
+<link rel="alternate" hreflang="ko" href="https://todaydate.ipe.rest/ko/journal/sound-and-touch/">
+<link rel="alternate" hreflang="ja" href="https://todaydate.ipe.rest/ja/journal/sound-and-touch/">
+<link rel="alternate" hreflang="zh-Hant" href="https://todaydate.ipe.rest/zh-hant/journal/sound-and-touch/">
+<link rel="alternate" hreflang="es" href="https://todaydate.ipe.rest/es/journal/sound-and-touch/">
+<link rel="alternate" hreflang="pt-BR" href="https://todaydate.ipe.rest/pt-br/journal/sound-and-touch/">
+<link rel="alternate" hreflang="fr" href="https://todaydate.ipe.rest/fr/journal/sound-and-touch/">
+<link rel="alternate" hreflang="de" href="https://todaydate.ipe.rest/de/journal/sound-and-touch/">
+<link rel="alternate" hreflang="id" href="https://todaydate.ipe.rest/id/journal/sound-and-touch/">
+<link rel="alternate" hreflang="th" href="https://todaydate.ipe.rest/th/journal/sound-and-touch/">
+<link rel="alternate" hreflang="vi" href="https://todaydate.ipe.rest/vi/journal/sound-and-touch/">
+<link rel="alternate" hreflang="tr" href="https://todaydate.ipe.rest/tr/journal/sound-and-touch/">
+<link rel="alternate" hreflang="x-default" href="https://todaydate.ipe.rest/journal/sound-and-touch/">
+<link rel="icon" href="/assets/icon.svg?v=20261119" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261211">
+<link rel="stylesheet" href="/assets/journal.css?v=20261126">
+<script>
+try { var s = localStorage.getItem('todaydate-theme'); if (s === 'light' || s === 'dark') document.documentElement.dataset.theme = s; } catch (e) {}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="/ko/">오늘 어때</a>
+    <div class="bar-end">
+      <a class="button secondary" href="/ko/journal/">저널</a>
+      <button type="button" class="button secondary theme-toggle" data-theme-toggle>테마</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap journal-post">
+  <p class="eyebrow"><a href="/ko/journal/">저널</a> · <time datetime="2026-12-13">2026-12-13</time></p>
+  <h1>데이트가 들리고 느껴지는 방식</h1>
+  <p class="muted lead">「오늘 어때」에서는 답을 고르거나 엔딩에 닿을 때 짧은 소리와 가벼운 진동이 납니다. 어떻게 만들었는지, 설정에서 어떻게 끄는지 소개합니다.</p>
+  <div class="prose">
+<p>「오늘 어때」에서 화면을 누르며 데이트를 이어 가면 휴대폰이 작은 신호로 답합니다. 다음 대사로 넘어갈 때와 답을 고를 때, 엔딩에 닿을 때의 소리와 진동이 다릅니다. 장면에 집중할 수 있도록 둘 다 은은하게 만들었습니다.</p>
+<h2>단순한 음으로 만든 소리</h2>
+<p>게임 화면의 효과음은 작은 스크립트로 사인파를 합성해 만들었습니다. 외부 음원을 쓰지 않아 다시 실행해도 같은 파일이 만들어집니다. 마림바나 종, 가볍게 톡 터지는 소리처럼 부드럽고 살짝 설레는 음을 골랐습니다. 소리가 깨지지 않도록 각 음의 최고 레벨도 낮췄습니다.</p>
+<p>신호마다 음량과 진동의 종류가 다릅니다. 다음 대사로 넘어가는 소리는 음량이 가장 낮고 진동도 가볍습니다. 답을 고를 때는 조금 더 또렷하게 느껴집니다. 밝은 엔딩 신호는 설정 음량이 가장 높고 진동이 가장 강합니다.</p>
+<h2>이야기를 따라가는 소리</h2>
+<p>대사가 한 글자씩 나타날 때 누르면 가벼운 소리와 함께 문장이 한 번에 보입니다. 새 장이 시작될 때는 다른 소리가 납니다. 답을 고르면 먼저 선택음이 들리고, 잠시 뒤 호감도에 유리한 답이면 음이 올라가고 불리한 답이면 내려갑니다. 중립인 답은 선택음만 납니다.</p>
+<p>이별 엔딩에는 더 잔잔한 소리가, 나머지 엔딩에는 밝은 소리가 납니다. 게임은 엔딩 화면으로 넘어갈 때 평소의 대사 넘김 소리 대신 엔딩 소리를 냅니다.</p>
+<p>빠르게 연타하면 금세 소음이 될 수 있어서, 소리마다 짧은 쉬는 시간이 있습니다. 그 안에 같은 순간이 또 오면 소리도 진동도 다시 나지 않습니다. 탭은 70밀리초, 엔딩은 꼬박 1초입니다.</p>
+<h2>방해되지 않게</h2>
+<p>이안의 목소리가 나오는 동안 새로 재생하는 게임 효과음의 음량은 iPhone과 Android 모두 평소의 40%입니다. iPhone에서는 듣고 있던 음악과 함께 들을 수 있고, 무음 모드에서는 효과음이 나지 않습니다.</p>
+<p>효과음이 켜져 있으면 플레이 화면에 들어갈 때 미리 불러오기 시작합니다. 첫 탭에 소리가 늦게 따라오는 일을 줄이기 위해서입니다.</p>
+<h2>설정에서 고르기</h2>
+<p>설정의 <strong>효과음</strong>과 <strong>진동</strong>은 기본으로 켜져 있습니다. 두 설정은 메뉴와 플레이 화면에 함께 적용됩니다. 스위치를 바꾸면 그때 켜져 있는 방식으로 반응합니다. 예를 들어 효과음을 끌 때도 진동이 켜져 있으면 손끝에 가벼운 진동이 올 수 있습니다.</p>
+<p>효과음을 끄고 진동을 켜 두면 답을 고를 때 손끝으로 가볍게 느낄 수 있습니다.</p>
+  </div>
+  <ul class="lang-list journal-languages"><li><a href="/journal/sound-and-touch/" hreflang="en" lang="en">English</a></li><li><a href="/ja/journal/sound-and-touch/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-hant/journal/sound-and-touch/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/journal/sound-and-touch/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/journal/sound-and-touch/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/fr/journal/sound-and-touch/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/journal/sound-and-touch/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/id/journal/sound-and-touch/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/th/journal/sound-and-touch/" hreflang="th" lang="th">ไทย</a></li><li><a href="/vi/journal/sound-and-touch/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/tr/journal/sound-and-touch/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
+  <p><a class="back" href="/ko/journal/">← 저널</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="muted">오늘 어때 · ipe Studio</p>
+    <nav aria-label="지원"><ul class="lang-list"><li><a href="/ko/journal/">저널</a></li><li><a href="/ko/privacy/">개인정보 처리방침</a></li><li><a href="/ko/terms/">이용약관</a></li><li><a href="/ko/support/">지원</a></li></ul></nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.querySelector('[data-theme-toggle]');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var r = document.documentElement;
+    var dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = dark ? 'light' : 'dark';
+    r.dataset.theme = next;
+    try { localStorage.setItem('todaydate-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
