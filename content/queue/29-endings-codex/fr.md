@@ -22,6 +22,6 @@ En haut de la liste, une ligne tient le compte : vos fins sur le total, puis vos
 
 Le nombre est là pour montrer ce qui reste ouvert, non pour vous presser — la collection est un relevé, pas un score.
 
-## La page anniversaire
+## La ligne anniversaire
 
-Les fins atteintes dans un mode spécial, comme un rendez-vous d’anniversaire, sont comptées sur leur propre ligne, tenues à part des neuf habituelles pour que les deux ne se mélangent pas. Cette ligne porte une petite étoile par personnage pour les fins trouvées, et son propre compte.
+Les fins atteintes dans un mode spécial, comme un Rendez-vous anniversaire, sont comptées sur leur propre ligne, tenues à part des habituelles pour que les deux ne se mélangent pas. Cette ligne montre trois petites étoiles par personnage, allumées pour les fins trouvées, et son propre compte.

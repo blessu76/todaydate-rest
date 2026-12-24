@@ -22,6 +22,6 @@ Listenin en üstünde bir satır sayıyı tutar: toplamın içinde kaç sonun ol
 
 Bu sayı seni sıkıştırmak için değil, hâlâ açık olanı göstermek için var — koleksiyon bir puan değil, bir kayıttır.
 
-## Yıl dönümü sayfası
+## Yıldönümü satırı
 
-Yıl dönümü buluşması gibi özel bir modda ulaşılan sonlar kendi satırında sayılır, her zamanki dokuzdan ayrı tutulur ki ikisi karışmasın. O satır, bulunan sonlar için her karaktere küçük bir yıldız taşır ve kendi sayısı vardır.
+Yıldönümü gibi özel bir modda ulaşılan sonlar, iki taraf karışmasın diye kendi satırında ve alışılmış sonlardan ayrı sayılır. Bu satırda her karakter için üç küçük yıldız bulunur; bulunan sonların yıldızları yanar. Satırın kendi sayısı da vardır.

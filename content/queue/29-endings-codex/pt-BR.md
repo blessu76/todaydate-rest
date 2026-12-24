@@ -22,6 +22,6 @@ No topo da lista, uma linha mantém a contagem: seus finais do total, e depois s
 
 O número está ali para mostrar o que ainda está aberto, não para pressionar você — a coleção é um registro, não uma pontuação.
 
-## A página de aniversário
+## A linha de aniversário
 
-Os finais alcançados em um modo especial, como um encontro de aniversário, são contados na própria linha, mantidos à parte dos nove de sempre para que os dois não se misturem. Essa linha carrega uma pequena estrela por personagem para os finais encontrados, e a própria contagem.
+Os finais alcançados em um modo especial, como um Date de aniversário, são contados na própria linha, mantidos à parte dos de sempre para que os dois não se misturem. Essa linha mostra três pequenas estrelas por personagem, acesas conforme os finais encontrados, e a própria contagem.

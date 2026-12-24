@@ -22,6 +22,6 @@ At the top of the list, a line keeps the count: your endings out of the total, t
 
 The number is there to show what is still open rather than to press you — the collection is a record, not a score.
 
-## The anniversary page
+## The anniversary row
 
-Endings reached in a special mode, like an anniversary date, are counted on their own row, kept apart from the nine usual ones so the two are not mixed up. That row carries a small star per character for the endings found, and its own count.
+Endings reached in a special mode, like an anniversary date, are counted on their own row, kept apart from the usual ones so the two are not mixed up. That row shows three small stars for each character, lit for the endings found, and its own count.

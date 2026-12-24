@@ -22,6 +22,6 @@ Di bagian atas daftar, satu baris memuat hitungannya: ending milikmu dari total,
 
 Angka itu ada untuk menunjukkan apa yang masih terbuka, bukan untuk mendesakmu — koleksi ini catatan, bukan skor.
 
-## Halaman ulang tahun
+## Baris hari jadi
 
-Ending yang dicapai di mode khusus, seperti kencan ulang tahun, dihitung di barisnya sendiri, dipisah dari sembilan yang biasa supaya keduanya tidak tertukar. Baris itu membawa bintang kecil untuk tiap karakter bagi ending yang ditemukan, dan hitungannya sendiri.
+Ending yang dicapai di mode khusus, seperti Kencan Hari Jadi, dihitung di barisnya sendiri, dipisah dari ending biasa supaya keduanya tidak tertukar. Baris itu menampilkan tiga bintang kecil untuk tiap karakter, yang menyala sesuai ending yang ditemukan, beserta hitungannya sendiri.

@@ -8,7 +8,7 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-오늘 어때 endet nicht, wenn ein Date endet. Jedes Ende, das du erreichst, wird in die **Enden-Sammlung** einsortiert, damit eine Runde, die du beendet hast, an einem Ort bleibt, an den du zurückblicken kannst.
+오늘 어때 endet nicht, wenn ein Date endet. Jedes Ende, das du erreichst, wird in die **Enden-Sammlung** einsortiert, damit eine Runde, die du beendet hast, an einem Ort bleibt, an dem du sie wieder ansehen kannst.
 
 ## Eine Zeile pro Figur
 
@@ -22,6 +22,6 @@ Oben in der Liste hält eine Zeile die Zahl: deine Enden von der Gesamtzahl, dan
 
 Die Zahl ist da, um zu zeigen, was noch offen ist, nicht um dich zu drängen — die Sammlung ist eine Aufzeichnung, kein Punktestand.
 
-## Die Jubiläumsseite
+## Die Jubiläumszeile
 
-Enden, die in einem besonderen Modus erreicht werden, etwa einem Jubiläums-Date, zählen in ihrer eigenen Zeile und bleiben getrennt von den üblichen neun, damit die beiden nicht vermischt werden. Diese Zeile trägt einen kleinen Stern pro Figur für die gefundenen Enden und ihre eigene Zahl.
+Enden, die in einem besonderen Modus erreicht werden, etwa einem Jubiläums-Date, zählen in ihrer eigenen Zeile und bleiben getrennt von den üblichen, damit die beiden nicht vermischt werden. Diese Zeile zeigt pro Figur drei kleine Sterne, die für gefundene Enden leuchten, und ihre eigene Zahl.

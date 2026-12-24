@@ -22,6 +22,6 @@ Arriba de la lista, una línea lleva la cuenta: tus finales sobre el total, y lu
 
 El número está para mostrar lo que sigue abierto, no para apremiarte: la colección es un registro, no una puntuación.
 
-## La página de aniversario
+## La fila de aniversario
 
-Los finales alcanzados en un modo especial, como una cita de aniversario, se cuentan en su propia fila, aparte de los nueve habituales para que los dos no se mezclen. Esa fila lleva una pequeña estrella por personaje para los finales encontrados, y su propia cuenta.
+Los finales alcanzados en un modo especial, como una cita de aniversario, se cuentan en su propia fila, aparte de los habituales para que los dos no se mezclen. Esa fila muestra tres pequeñas estrellas por personaje, encendidas según los finales encontrados, y su propia cuenta.

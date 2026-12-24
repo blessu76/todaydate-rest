@@ -24,4 +24,4 @@ Con số ở đó để cho thấy những gì còn bỏ ngỏ, chứ không ph�
 
 ## Hàng ngày kỷ niệm
 
-Những kết thúc đạt được trong chế độ đặc biệt, như một buổi hẹn kỷ niệm, được đếm ở hàng riêng, tách khỏi chín kết thúc thường để hai bên không lẫn vào nhau. Hàng đó mang một ngôi sao nhỏ cho mỗi nhân vật ứng với các kết thúc đã tìm được, cùng số đếm riêng.
+Các kết thúc đạt được trong chế độ đặc biệt, như một buổi hẹn kỷ niệm, được đếm ở hàng riêng, tách khỏi các kết thúc thường để hai nhóm không bị lẫn. Hàng đó có ba ngôi sao nhỏ cho mỗi nhân vật, sáng lên theo các kết thúc đã tìm được, cùng số đếm riêng.
