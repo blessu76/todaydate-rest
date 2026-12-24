@@ -15,15 +15,15 @@ Die Ziehung hält vier Dinge gleichzeitig ein.
 
 - **Die Zeit läuft vorwärts.** Szenen sind mit Tag, Abend oder Nacht markiert, und eine spätere wird nie vor eine frühere gesetzt.
 - **Eine Jahreszeit und eine Art Wetter.** Setzt eine Szene eine Jahreszeit und eine Wettergruppe fest — Regen oder klar und Schnee —, gilt das für den Rest der Runde.
-- **Ein Thema pro Runde.** Eine Runde besteht entweder nur aus freien Szenen, oder sie stützt sich auf ein einzelnes Paket, das du besitzt.
+- **Ein Thema pro Runde.** Eine Runde besteht entweder nur aus kostenlosen Szenen, oder sie stützt sich auf ein einzelnes Paket, das du besitzt.
 - **Verweise warten, bis sie dran sind.** Eine Szene, deren Text auf einen früheren Moment verweist, erscheint erst nach diesem Moment.
 
 Wenn keine Szene zu einem Teil passt, lässt das Spiel keine Lücke. Es lockert die Regeln eine nach der anderen, in einer festen Reihenfolge: zuerst die Zeit, dann die Jahreszeit, dann das Wetter, dann die Verweisregel. Zuletzt gibt die Regel nach, die eine Geschichte zusammenhält.
 
 ## Wenn ein Paket die Runde übernimmt
 
-Ein Paket wird nicht Szene für Szene eingewoben. Etwa jede dritte Runde, wenn du ein Szenenpaket besitzt, wird dieses Paket zum Thema der Runde. In einer Themenrunde werden mindestens die Hälfte der Szenen des Pakets verwendet, ausgewählt nach denselben Regeln wie die freien, und die freien Szenen füllen die Teile, die es nicht erreicht.
+Ein Paket wird nicht Szene für Szene eingewoben. Wenn du ein Szenenpaket besitzt, wird dieses Paket in etwa jeder dritten Runde zum Thema. In einer Themenrunde wird mindestens die Hälfte der Szenen des Pakets verwendet, ausgewählt nach denselben Regeln wie die kostenlosen, und die kostenlosen Szenen füllen die Teile, die es nicht erreicht.
 
-Jahreszeit und Wetter des Pakets stehen von Beginn der Runde an fest, ein Regenpaket ergibt also durchweg ein verregnetes Date. Kann ein Paket eine Runde nicht ausreichend füllen, zieht das Spiel erneut, und wenn keiner der Versuche klappt, wird eine schlichte Runde verwendet.
+Jahreszeit und Wetter des Pakets stehen von Beginn der Runde an fest, ein Regenpaket ergibt also durchweg ein verregnetes Date. Kann ein Paket eine Runde nicht ausreichend füllen, zieht das Spiel erneut, und und wenn keiner der Versuche klappt, behält das Spiel die Runde, in der die meisten Szenen des Pakets verwendet wurden.
 
 Ein Jubiläumspaket ist anders: Wenn du diesen Modus einschaltest, sind seine Szenen fest in ihren Teilen statt gezogen, sodass diese drei Momente jedes Mal dieselben sind.
