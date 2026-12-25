@@ -22,7 +22,7 @@ Quando nenhuma cena encaixa numa parte, o jogo não deixa lacuna. Ele afrouxa as
 
 ## Quando um pacote assume a partida
 
-Um pacote não é entrelaçado cena a cena. Em cerca de uma partida a cada três, se você tem um pacote de cenas, esse pacote vira o tema da partida. Numa partida temática, pelo menos metade das cenas do pacote é usada, escolhida pelas mesmas regras das livres, e as cenas gratuitas preenchem as partes que ele não alcança.
+Um pacote não é entrelaçado cena a cena. Em cerca de uma partida a cada três, se você tem um pacote de cenas, esse pacote vira o tema da partida. Numa partida temática, pelo menos metade das cenas do pacote é usada, escolhida pelas mesmas regras das gratuitas, e as cenas gratuitas preenchem as partes que ele não alcança.
 
 A estação e o tempo do pacote ficam definidos desde o começo da partida, então um pacote de chuva dá um encontro chuvoso do início ao fim. Se um pacote não preenche o suficiente uma partida, o sorteio tenta de novo, e se nenhuma tentativa dá certo, fica a partida que usou mais cenas do pacote.
 

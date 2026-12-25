@@ -15,7 +15,7 @@ En la pantalla de inicio, las tarjetas de estos personajes se ven igual que las 
 
 ## Después del encuentro
 
-Cuando termina la escena de la vista previa, aparece una pantalla breve. Muestra el personaje, el título de su historia y la frase «Has completado el primer encuentro.». Desde aquí puedes abrir la historia o dar un paso atrás.
+Cuando termina la escena de la vista previa, aparece una pantalla breve. Muestra el personaje, el título de su historia y la frase «Has completado el primer encuentro». Desde aquí puedes abrir la historia o dar un paso atrás.
 
 - El botón principal abre la historia por los puntos que cuesta. Si ya la tienes abierta, ese mismo botón simplemente empieza la cita.
 - Si te faltan puntos, un segundo botón lleva a los paquetes de puntos, y el juego lo dice en una línea bajo el botón.

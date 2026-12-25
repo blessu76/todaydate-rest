@@ -15,7 +15,7 @@ Auf dem Startbildschirm sehen die Karten dieser Figuren aus wie die anderen, doc
 
 ## Nach der Begegnung
 
-Wenn die Vorschauszene endet, übernimmt ein kurzer Bildschirm. Er zeigt die Figur, den Titel ihrer Geschichte und den Satz „Das erste Treffen ist vorbei." Von hier kannst du die Geschichte öffnen oder einen Schritt zurückgehen.
+Wenn die Vorschauszene endet, übernimmt ein kurzer Bildschirm. Er zeigt die Figur, den Titel ihrer Geschichte und den Satz „Das erste Treffen ist vorbei.“ Von hier kannst du die Geschichte öffnen oder einen Schritt zurückgehen.
 
 - Die Hauptschaltfläche öffnet die Geschichte für die Punkte, die sie kostet. Ist sie schon offen, startet dieselbe Schaltfläche einfach das Date.
 - Reichen die Punkte nicht, führt eine zweite Schaltfläche zu den Punktepaketen, und das Spiel sagt es in einer Zeile unter der Schaltfläche.

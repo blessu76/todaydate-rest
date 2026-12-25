@@ -24,6 +24,6 @@ Wenn keine Szene zu einem Teil passt, lässt das Spiel keine Lücke. Es lockert 
 
 Ein Paket wird nicht Szene für Szene eingewoben. Wenn du ein Szenenpaket besitzt, wird dieses Paket in etwa jeder dritten Runde zum Thema. In einer Themenrunde wird mindestens die Hälfte der Szenen des Pakets verwendet, ausgewählt nach denselben Regeln wie die kostenlosen, und die kostenlosen Szenen füllen die Teile, die es nicht erreicht.
 
-Jahreszeit und Wetter des Pakets stehen von Beginn der Runde an fest, ein Regenpaket ergibt also durchweg ein verregnetes Date. Kann ein Paket eine Runde nicht ausreichend füllen, zieht das Spiel erneut, und und wenn keiner der Versuche klappt, behält das Spiel die Runde, in der die meisten Szenen des Pakets verwendet wurden.
+Jahreszeit und Wetter des Pakets stehen von Beginn der Runde an fest, ein Regenpaket ergibt also durchweg ein verregnetes Date. Kann ein Paket eine Runde nicht ausreichend füllen, zieht das Spiel erneut, und wenn keiner der Versuche klappt, behält das Spiel die Runde, in der die meisten Szenen des Pakets verwendet wurden.
 
 Ein Jubiläumspaket ist anders: Wenn du diesen Modus einschaltest, sind seine Szenen fest in ihren Teilen statt gezogen, sodass diese drei Momente jedes Mal dieselben sind.

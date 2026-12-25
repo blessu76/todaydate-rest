@@ -22,7 +22,7 @@ Kalau tidak ada adegan yang cocok untuk sebuah bagian, permainan tidak membiarka
 
 ## Saat sebuah paket mengambil alih babak
 
-Sebuah paket tidak ditenun adegan demi adegan. Kira-kira satu dari tiga babak, kalau kamu punya paket adegan, paket itu menjadi tema babak tersebut. Di babak bertema, setidaknya separuh adegan paket dipakai, dipilih dengan aturan yang sama seperti adegan gratis, dan adegan gratis mengisi bagian yang tidak dijangkau paket.
+Sebuah paket tidak ditenun adegan demi adegan. Di kira-kira satu dari tiga babak, kalau kamu punya paket adegan, paket itu menjadi tema babak tersebut. Di babak bertema, setidaknya separuh adegan paket dipakai, dipilih dengan aturan yang sama seperti adegan gratis, dan adegan gratis mengisi bagian yang tidak dijangkau paket.
 
 Musim dan cuaca paket ditetapkan sejak awal babak, jadi paket hujan memberi kencan yang hujan dari awal sampai akhir. Kalau sebuah paket tidak cukup mengisi satu babak, undian mencoba lagi, dan kalau tak ada percobaan yang berhasil, babak dengan adegan paket terbanyak yang dipakai.
 

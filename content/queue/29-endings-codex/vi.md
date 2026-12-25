@@ -14,7 +14,7 @@ copy_review_date: 2026-12-24
 
 Bộ sưu tập là một danh sách, mỗi nhân vật một hàng. Một hàng gồm gương mặt, tên và ba ô — một ô cho mỗi kết thúc: Hai trái tim chạm nhau!, Làm bạn tốt và Lời tạm biệt tiếc nuối. Ô trống là một đường viền nét đứt chứa ba dấu hỏi. Khi bạn đạt một kết thúc, ô đó được lấp đầy bằng viền vàng, một ngôi sao và tên của kết thúc đó.
 
-Bên cạnh ba ô là một dấu tròn nhỏ cho cảnh thưởng, khoảnh khắc ngắn trên sân thượng mà bạn có thể ở lại sau Hai trái tim chạm nhau! hoặc Làm bạn tốt. Nó bắt đầu là một ổ khóa và chuyển thành dấu tích khi bạn đã xem. Những nhân vật có câu chuyện kèm cảnh thưởng thì có dấu này; nhân vật không có chỉ được hiển thị mà không có nó.
+Bên cạnh ba ô là một dấu tròn nhỏ cho cảnh thưởng, khoảnh khắc ngắn trên sân thượng mà bạn có thể ở lại sau Hai trái tim chạm nhau! hoặc Làm bạn tốt. Nó bắt đầu là một ổ khóa và chuyển thành dấu tích khi bạn đã xem. Những nhân vật có câu chuyện kèm cảnh thưởng thì có dấu này; nhân vật không có cảnh thưởng thì không hiện dấu này.
 
 ## Đếm những gì còn lại
 

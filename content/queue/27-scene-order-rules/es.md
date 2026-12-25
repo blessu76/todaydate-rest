@@ -22,8 +22,8 @@ Cuando ninguna escena encaja en una parte, el juego no deja un hueco. Va relajan
 
 ## Cuando un pack se hace cargo de la partida
 
-Un pack no se entreteje escena a escena. Aproximadamente una partida de cada tres, si tienes un pack de escenas, ese pack se convierte en el tema de la partida. En una partida temática se usa al menos la mitad de las escenas del pack, elegidas con las mismas reglas que las gratuitas, y las escenas gratuitas llenan las partes que no alcanza.
+Un pack no se entreteje escena a escena. En aproximadamente una de cada tres partidas, si tienes un pack de escenas, ese pack se convierte en el tema de la partida. En una partida temática se usa al menos la mitad de las escenas del pack, elegidas con las mismas reglas que las gratuitas, y las escenas gratuitas llenan las partes que no alcanza.
 
-La estación y el tiempo del pack se fijan desde el principio de la partida, así que un pack de lluvia da una cita lluviosa de principio a fin. Si un pack no llena lo suficiente una partida, el sorteo lo intenta de nuevo, y si ninguno de los intentos sale bien, se usa una partida normal.
+La estación y el tiempo del pack se fijan desde el principio de la partida, así que un pack de lluvia da una cita lluviosa de principio a fin. Si un pack no llena lo suficiente una partida, el sorteo lo intenta de nuevo, y si ninguno de los intentos sale bien, se queda con la partida que usó más escenas del pack.
 
 Un pack de aniversario es distinto: cuando activas ese modo, sus escenas quedan fijas en sus partes en lugar de sortearse, así que esos tres momentos son siempre los mismos.

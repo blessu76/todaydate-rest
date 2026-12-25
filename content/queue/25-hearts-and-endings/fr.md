@@ -21,6 +21,6 @@ Chaque fin affiche une réplique écrite pour ce personnage et ce dénouement, s
 
 ## Les étoiles, le toit et la collection
 
-Cœurs à l’unisson ! vaut trois étoiles, Juste de l’amitié deux, et Un au revoir doux-amer une. Après Cœurs à l’unisson ! ou Juste de l’amitié, vous pouvez rester pour une scène gratuite de plus — un bref moment sur le toit, que Un au revoir doux-amer ne débloque pas. Chaque personne a trois fins à découvrir, et Daon, Ian et Seou ont aussi chacun une scène bonus, et tout ce que vous atteignez est conservé dans la Collection de fins.
+Cœurs à l’unisson ! vaut trois étoiles, Juste de l’amitié deux, et Un au revoir doux-amer une. Après Cœurs à l’unisson ! ou Juste de l’amitié, vous pouvez rester pour une scène gratuite de plus — un bref moment sur le toit, qu’Un au revoir doux-amer ne débloque pas. Chaque personne a trois fins à découvrir, et Daon, Ian et Seou ont aussi chacun une scène bonus, et tout ce que vous atteignez est conservé dans la Collection de fins.
 
 La jauge n’est pas là pour vous faire échouer. Elle est là pour donner un peu de poids à chaque réponse, afin que la fin ressemble à quelque chose que vous avez bâti.

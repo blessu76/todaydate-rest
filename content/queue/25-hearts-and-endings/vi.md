@@ -1,6 +1,6 @@
 ---
 title: "Những trái tim, và ba cách một buổi hẹn có thể kết thúc"
-description: "Mỗi câu trả lời đều làm thanh trái tim nhích lên. Nơi nó dừng lại quyết định một trong ba kết thúc: Hai trái tim chạm nhau!, Làm bạn tốt, hay Lời tạm biệt tiếc nuối."
+description: "Mỗi câu trả lời đều làm thanh trái tim dịch chuyển. Nơi nó dừng lại quyết định một trong ba kết thúc: Hai trái tim chạm nhau!, Làm bạn tốt, hay Lời tạm biệt tiếc nuối."
 category: product
 lang: vi
 copy_review: iris

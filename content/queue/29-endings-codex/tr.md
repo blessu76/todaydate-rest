@@ -24,4 +24,4 @@ Bu sayı seni sıkıştırmak için değil, hâlâ açık olanı göstermek içi
 
 ## Yıldönümü satırı
 
-Yıldönümü gibi özel bir modda ulaşılan sonlar, iki taraf karışmasın diye kendi satırında ve alışılmış sonlardan ayrı sayılır. Bu satırda her karakter için üç küçük yıldız bulunur; bulunan sonların yıldızları yanar. Satırın kendi sayısı da vardır.
+Yıldönümü Buluşması gibi özel bir modda ulaşılan sonlar, iki taraf karışmasın diye kendi satırında ve alışılmış sonlardan ayrı sayılır. Bu satırda her karakter için üç küçük yıldız bulunur; bulunan sonların yıldızları yanar. Satırın kendi sayısı da vardır.

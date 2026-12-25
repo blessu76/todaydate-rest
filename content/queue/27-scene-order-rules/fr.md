@@ -24,6 +24,6 @@ Quand aucune scène ne convient à un moment, le jeu ne laisse pas de trou. Il a
 
 Un pack n’est pas tissé scène par scène. Environ une partie sur trois, si vous possédez un pack de scènes, ce pack devient le thème de la partie. Dans une partie thématique, au moins la moitié des scènes du pack sont utilisées, choisies selon les mêmes règles que les scènes gratuites, et les scènes gratuites remplissent les moments qu’il ne couvre pas.
 
-La saison et le temps du pack sont fixés dès le début de la partie, si bien qu’un pack pluvieux donne un rendez-vous pluvieux du début à la fin. Si un pack ne remplit pas assez une partie, le tirage recommence, et si aucune tentative ne réussit, une partie ordinaire est utilisée.
+La saison et le temps du pack sont fixés dès le début de la partie, si bien qu’un pack pluvieux donne un rendez-vous pluvieux du début à la fin. Si un pack ne remplit pas assez une partie, le tirage recommence, et si aucune tentative ne réussit, le jeu garde la partie qui a utilisé le plus de scènes du pack.
 
 Un pack d’anniversaire est différent : quand vous activez ce mode, ses scènes sont fixes dans leurs moments plutôt que tirées, de sorte que ces trois instants sont toujours les mêmes.

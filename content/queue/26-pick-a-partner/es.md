@@ -14,7 +14,7 @@ Una partida de 오늘 어때 empieza con la pregunta: «Elige con quién pasará
 Cada tarjeta lleva las mismas cuatro cosas, para que puedas compararlas de un vistazo.
 
 - Una cara redonda, dibujada para ese personaje.
-- Su nombre, con su rol al lado: a qué se dedica o cómo la conoces.
+- Su nombre, con su rol al lado: a qué se dedica o cómo lo conoces.
 - Dos palabras clave, como un boceto rápido de su personalidad.
 - Una línea corta que marca el tono de conocerlo.
 

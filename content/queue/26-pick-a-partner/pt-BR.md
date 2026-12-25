@@ -7,11 +7,11 @@ copy_review: iris
 copy_review_date: 2026-12-24
 ---
 
-Uma rodada de 오늘 어때 começa com a pergunta: "Escolha com quem você vai passar o dia." Daon, Ian e Seou ficam numa coluna de cartões. Tocar em uma a seleciona, e só então o botão **Começar o encontro** abaixo da lista fica ativo.
+Uma rodada de 오늘 어때 começa com a pergunta: "Escolha com quem você vai passar o dia." Daon, Ian e Seou ficam numa coluna de cartões. Tocar em um o seleciona, e só então o botão **Começar o encontro** abaixo da lista fica ativo.
 
 ## O que um cartão mostra
 
-Cada cartão traz as mesmas quatro coisas, para você compará-las de relance.
+Cada cartão traz as mesmas quatro coisas, para você compará-los de relance.
 
 - Um rosto redondo, desenhado para aquele personagem.
 - O nome, com o papel ao lado — o que a pessoa faz ou como você a conhece.
@@ -20,7 +20,7 @@ Cada cartão traz as mesmas quatro coisas, para você compará-las de relance.
 
 O formato do cartão é fixo. O que muda é quem aparece nele, então um personagem novo encaixa no mesmo lugar sem que a tela precise de um layout novo.
 
-## Cartões bloqueadas
+## Cartões bloqueados
 
 Um personagem que tem sua própria história paga aparece na mesma lista, mas o cartão mostra um cadeado em vez de um visto até você abrir essa história. O primeiro encontro é jogável de graça como prévia, então você pode conhecê-lo uma vez antes de decidir qualquer coisa.
 

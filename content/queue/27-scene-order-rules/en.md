@@ -25,6 +25,6 @@ When no scene fits a part, the game does not leave a gap. It loosens the rules o
 
 A pack is not woven in scene by scene. About one round in three, if you own a scene pack, that pack becomes the round's theme. In a theme round, at least half of the pack's scenes are used, chosen by the same rules as the free ones, and the free scenes fill the parts it does not reach.
 
-The pack's season and weather are set from the start of the round, so a rainy pack gives a rainy date throughout. If a pack cannot fill enough of a round, the draw tries again, and and if none of the tries works out, it keeps the one that used the most of the pack's scenes.
+The pack's season and weather are set from the start of the round, so a rainy pack gives a rainy date throughout. If a pack cannot fill enough of a round, the draw tries again, and if none of the tries works out, it keeps the one that used the most of the pack's scenes.
 
 An anniversary pack is different: when you turn that mode on, its scenes are fixed in their parts rather than drawn, so those three moments are the same every time.

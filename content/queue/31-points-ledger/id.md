@@ -18,6 +18,6 @@ Membuka paket adegan atau cerita karakter menulis catatan dengan cara yang sama,
 
 ## Saat berkasnya rusak
 
-Catatan-catatan itu hidup di sebuah berkas di perangkat. Kalau berkas itu sampai tak terbaca, aplikasi tidak membuangnya atau menimpanya. Aplikasi menyisihkan salinan yang rusak dengan nama yang menandainya rusak lalu melanjutkan dengan daftar yang bersih. Salinan lamanya dibiarkan di tempatnya, supaya bisa diperiksa manual nanti kalau penting.
+Catatan-catatan itu tersimpan di sebuah berkas di perangkat. Kalau berkas itu sampai tak terbaca, aplikasi tidak membuangnya atau menimpanya. Aplikasi menyisihkan salinan yang rusak dengan nama yang menandainya rusak lalu melanjutkan dengan daftar yang bersih. Salinan lamanya dibiarkan di tempatnya, supaya bisa diperiksa manual nanti kalau penting.
 
 Poin adalah satu-satunya tempat di mana kesalahan akan merugikanmu, jadi kami memperlakukan catatan sebagai sumber kebenaran dan membiarkan saldo mengikutinya.
