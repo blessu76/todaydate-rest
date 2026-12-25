@@ -28,6 +28,6 @@ Auch die letzten Sätze ändern sich. Daon fragt: „Danke für diese 100 Tage. 
 
 ## Ein eigener Bereich in der Sammlung
 
-Enden aus 100-Tage-Dates landen in einem eigenen Bereich **100 Tage** der Enden-Sammlung und mischen sich nicht unter die üblichen neun. So gibt es mit Daon, Ian und Seou jeweils drei weitere Enden zu entdecken.
+Enden aus 100-Tage-Dates landen in einem eigenen Bereich **100 Tage** der Enden-Sammlung und mischen sich nicht unter die üblichen. So gibt es mit Daon, Ian und Seou jeweils drei weitere Enden zu entdecken.
 
 Der Chip erscheint nur bei Daon, Ian und Seou. Figurengeschichten folgen ihrem eigenen festen Verlauf, deshalb bleibt das Jubiläum den dreien vorbehalten, die du an jedem Tag treffen kannst.

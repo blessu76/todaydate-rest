@@ -28,6 +28,6 @@ Les dernières répliques changent aussi. Daon demande : « Merci pour ces 100 j
 
 ## Une section à part dans la collection
 
-Les fins des rendez-vous des 100 jours rejoignent leur propre section **100 jours** dans la Collection de fins, sans se mêler aux neuf fins habituelles. Cela fait trois fins de plus à découvrir avec Daon, avec Ian et avec Seou.
+Les fins des rendez-vous des 100 jours rejoignent leur propre section **100 jours** dans la Collection de fins, sans se mêler aux fins habituelles. Cela fait trois fins de plus à découvrir avec Daon, avec Ian et avec Seou.
 
 Le bouton n’apparaît qu’avec Daon, Ian et Seou. Les histoires de personnages suivent leur propre parcours fixe : l’anniversaire reste donc réservé aux trois personnes que vous pouvez rencontrer n’importe quel jour.

@@ -28,6 +28,6 @@ As últimas falas também mudam. Daon pergunta: «Agradeço por esses 100 dias. 
 
 ## Uma seção à parte na coleção
 
-Os finais dos dates de 100 dias vão para a seção própria **100 dias** da Coleção de finais, sem se misturar com os nove de sempre. São mais três finais para descobrir com Daon, com Ian e com Seou.
+Os finais dos dates de 100 dias vão para a seção própria **100 dias** da Coleção de finais, sem se misturar com os de sempre. São mais três finais para descobrir com Daon, com Ian e com Seou.
 
 O chip só aparece para Daon, Ian e Seou. As histórias de personagens seguem um percurso fixo próprio, então o aniversário fica com as três pessoas que você pode encontrar em qualquer dia.

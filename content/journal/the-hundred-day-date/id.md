@@ -28,6 +28,6 @@ Kalimat penutupnya juga berubah. Daon bertanya, â€œMakasih untuk 100 hari ini. â
 
 ## Bagian tersendiri di koleksi
 
-Ending dari kencan 100 hari masuk ke bagian **100 hari** tersendiri di Koleksi Ending, jadi tidak bercampur dengan sembilan ending biasa. Artinya ada tiga ending lagi untuk dicari bersama Daon, Ian, dan Seou masing-masing.
+Ending dari kencan 100 hari masuk ke bagian **100 hari** tersendiri di Koleksi Ending, jadi tidak bercampur dengan ending biasa. Artinya ada tiga ending lagi untuk dicari bersama Daon, Ian, dan Seou masing-masing.
 
 Chip ini hanya muncul untuk Daon, Ian, dan Seou. Cerita karakter mengikuti alurnya sendiri yang sudah tetap, jadi hari jadi disimpan untuk tiga orang yang bisa kamu temui kapan saja.

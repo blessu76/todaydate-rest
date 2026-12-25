@@ -27,6 +27,6 @@ The closing lines change too. Daon says, “Thank you for these 100 days. ...Wil
 
 ## A separate page in the Collection
 
-Endings from 100-day dates go into their own **100 Days** section of the Collection, so they don't mix with the regular nine. That gives you three more endings for each of Daon, Ian and Seou to look for.
+Endings from 100-day dates go into their own **100 Days** section of the Collection, so they don’t mix with the usual ones. That gives you three more endings for each of Daon, Ian and Seou to look for.
 
 The chip only appears for Daon, Ian and Seou. Character stories follow their own fixed course, so the anniversary stays with the three you can meet on any day.

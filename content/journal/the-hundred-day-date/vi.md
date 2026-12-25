@@ -28,6 +28,6 @@ Câu thoại cuối cũng thay đổi. Daon hỏi: “Cảm ơn bạn vì 100 ng
 
 ## Một mục riêng trong bộ sưu tập
 
-Kết thúc của buổi hẹn 100 ngày được gom vào mục **100 ngày** riêng trong Bộ sưu tập kết thúc, không lẫn với chín kết thúc thường. Nghĩa là với mỗi người Daon, Ian và Seou, bạn có thêm ba kết thúc để tìm.
+Kết thúc của buổi hẹn 100 ngày được gom vào mục **100 ngày** riêng trong Bộ sưu tập kết thúc, không lẫn với các kết thúc thường. Nghĩa là với mỗi người Daon, Ian và Seou, bạn có thêm ba kết thúc để tìm.
 
 Nút này chỉ hiện với Daon, Ian và Seou. Câu chuyện riêng của nhân vật đi theo lộ trình cố định của chúng, nên ngày kỷ niệm được dành cho ba người bạn có thể gặp bất cứ ngày nào.

@@ -28,6 +28,6 @@ Son replikler de değişir. Daon sorar: “Bu 100 gün için teşekkür ederim. 
 
 ## Koleksiyonda ayrı bir bölüm
 
-100 günlük buluşmaların sonları Son Koleksiyonu’nda kendi **100 gün** bölümüne gider ve alışılmış dokuz sonla karışmaz. Böylece Daon, Ian ve Seou’nun her biri için aranacak üç son daha olur.
+100 günlük buluşmaların sonları Son Koleksiyonu’nda kendi **100 gün** bölümüne gider ve alışılmış sonlarla karışmaz. Böylece Daon, Ian ve Seou’nun her biri için aranacak üç son daha olur.
 
 Çip yalnızca Daon, Ian ve Seou için görünür. Karakter hikâyeleri kendi sabit yollarını izler; bu yüzden yıldönümü, her gün karşılaşabileceğin bu üç kişiye ayrılmıştır.

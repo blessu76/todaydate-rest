@@ -28,6 +28,6 @@ Las últimas frases también cambian. Daon pregunta: «Gracias por estos 100 dí
 
 ## Una sección aparte en la colección
 
-Los finales de las citas de 100 días van a su propia sección **100 días** de la Colección de finales, así que no se mezclan con los nueve habituales. Son tres finales más por descubrir con Daon, con Ian y con Seou.
+Los finales de las citas de 100 días van a su propia sección **100 días** de la Colección de finales, así que no se mezclan con los habituales. Son tres finales más por descubrir con Daon, con Ian y con Seou.
 
 La etiqueta solo aparece con Daon, Ian y Seou. Las historias de personajes siguen su propio recorrido fijo, así que el aniversario queda para los tres que puedes conocer cualquier día.
